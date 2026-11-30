@@ -55,7 +55,11 @@ let
     let
       dir = ../modules + "/${kind}";
       names = lib.optionals (builtins.pathExists dir) (
-        lib.attrNames (lib.filterAttrs (_: type: type == "directory") (builtins.readDir dir))
+        lib.attrNames (
+          lib.filterAttrs (
+            name: type: type == "directory" && builtins.pathExists (dir + "/${name}/default.nix")
+          ) (builtins.readDir dir)
+        )
       );
       withTest = lib.filter (name: builtins.pathExists (dir + "/${name}/${file}")) names;
     in

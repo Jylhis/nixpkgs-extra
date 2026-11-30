@@ -50,7 +50,11 @@ let
     let
       dir = ./modules + "/${kind}";
       names = lib.optionals (builtins.pathExists dir) (
-        lib.attrNames (lib.filterAttrs (_: type: type == "directory") (builtins.readDir dir))
+        lib.attrNames (
+          lib.filterAttrs (
+            name: type: type == "directory" && builtins.pathExists (dir + "/${name}/default.nix")
+          ) (builtins.readDir dir)
+        )
       );
       modules = lib.genAttrs names (name: {
         key = "nixpkgs-extra/${kind}/${name}";

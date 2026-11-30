@@ -20,7 +20,11 @@ let
     "haxe-hxcpp"
   ];
 
-  names = lib.attrNames (lib.filterAttrs (_: type: type == "directory") (builtins.readDir ./.));
+  names = lib.attrNames (
+    lib.filterAttrs (
+      name: type: type == "directory" && builtins.pathExists (./. + "/${name}/package.nix")
+    ) (builtins.readDir ./.)
+  );
 
   scope = lib.makeScope pkgs.newScope (
     self:
