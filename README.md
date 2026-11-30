@@ -84,18 +84,13 @@ Option references: [NixOS modules](docs/nixos-options.md),
 
 - [`dynamic-dispatch`](packages/dynamic-dispatch/package.nix): Dynamic operator dispatch for AMD Ryzen AI ([homepage](https://github.com/amd/DynamicDispatch))
 - [`fastflowlm`](packages/fastflowlm/package.nix): NPU-optimized LLM runtime for AMD Ryzen AI ([homepage](https://github.com/FastFlowLM/FastFlowLM))
-- [`graph-engine`](packages/graph-engine/package.nix): Graph execution engine for AMD Vitis AI ([homepage](https://github.com/amd/graph_engine))
 - [`lemonade-server`](packages/lemonade-server/package.nix): Local AI server with OpenAI-compatible API for NPU/GPU inference ([homepage](https://github.com/lemonade-sdk/lemonade))
 - [`mlir-aie`](packages/mlir-aie/package.nix): MLIR-based toolchain for the AMD AI Engine ([homepage](https://github.com/Xilinx/mlir-aie))
 - [`onnxruntime-vitisai`](packages/onnxruntime-vitisai/package.nix): ONNX Runtime with the VitisAI execution provider for the AMD Ryzen AI NPU ([homepage](https://github.com/microsoft/onnxruntime))
 - [`python-onnxruntime-vitisai`](packages/python-onnxruntime-vitisai/package.nix): ONNX Runtime Python bindings with the VitisAI execution provider ([homepage](https://github.com/microsoft/onnxruntime))
-- [`target-factory`](packages/target-factory/package.nix): Factory to generate DPU target descriptions for AMD Vitis AI ([homepage](https://github.com/amd/target_factory))
 - [`trace-logging`](packages/trace-logging/package.nix): Trace logging library for AMD Vitis AI ([homepage](https://github.com/amd/trace_logging))
-- [`unilog`](packages/unilog/package.nix): Unified logging library for AMD Vitis AI ([homepage](https://github.com/amd/unilog))
-- [`vart`](packages/vart/package.nix): Vitis AI Runtime for AMD accelerators ([homepage](https://github.com/amd/vart))
 - [`vllm-rocm`](packages/vllm-rocm/package.nix): Prebuilt vLLM with the TheRock ROCm backend for AMD Strix APUs ([homepage](https://github.com/lemonade-sdk/vllm-rocm))
 - [`xaiengine`](packages/xaiengine/package.nix): AMD AI Engine runtime driver library ([homepage](https://github.com/Xilinx/aie-rt))
-- [`xir`](packages/xir/package.nix): Xilinx Intermediate Representation for deep learning algorithms ([homepage](https://github.com/amd/xir))
 - [`xrt`](packages/xrt/package.nix): Xilinx Runtime (XRT) for AMD Ryzen AI NPU ([homepage](https://github.com/Xilinx/XRT))
 - [`xrt-plugin-amdxdna`](packages/xrt-plugin-amdxdna/package.nix): AMD XDNA driver plugin for XRT, adding Ryzen AI NPU support ([homepage](https://github.com/amd/xdna-driver))
 

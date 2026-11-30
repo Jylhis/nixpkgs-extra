@@ -116,13 +116,8 @@ https://github.com/robcohen/nixpkgs
 Files:
 
 - `packages/dynamic-dispatch/`
-- `packages/graph-engine/`
-- `packages/target-factory/`
 - `packages/trace-logging/`
-- `packages/unilog/`
-- `packages/vart/`
 - `packages/xaiengine/`
-- `packages/xir/`
 
 ```
 MIT License
