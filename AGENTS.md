@@ -14,14 +14,16 @@ check that enforces each one here, and the submission steps.
 - `flake.nix`: wraps `default.nix` per system and adds `checks`, `formatter`,
   `apps.update`, `apps.update-docs`, `apps.nur-eval` and a dev shell.
 - `nur.nix`: the NUR entry point (see NUR).
-- `packages/<name>/package.nix`: one directory per package, auto-discovered.
-  Every package is called from one scope (`packages/default.nix`) that holds
+- `packages/<name>/package.nix`: one directory per package, auto-discovered
+  (a directory without `package.nix` is ignored). Every package is called from one scope (`packages/default.nix`) that holds
   all of them plus a `lib` whose `maintainers` include ours, so a
   package asks for another one by naming it as an argument.
 - `modules/nixos/<name>/default.nix`, `modules/home/<name>/default.nix`:
-  auto-discovered and exported as `nixosModules.<name>` / `homeModules.<name>`
-  (plus `default`, importing all). Modules receive `extraPkgs` (this repo's
-  packages built against the module's `pkgs`) and `extraLib`.
+  auto-discovered and exported as paths, `nixosModules.<name>` /
+  `homeModules.<name>`, plus `default` (`modules/<kind>/default.nix`,
+  importing all). NUR asks for paths; the `module-exports` check keeps them
+  so. Each module imports `../../common.nix`, which provides `extraPkgs`
+  (this repo's packages built against the module's `pkgs`) and `extraLib`.
 - `modules/<kind>/<name>/test.nix`: eval test, exported as the
   `<kind>-<name>` check. `modules/nixos/<name>/vm-test.nix`: VM test
   (`vm-<name>`).

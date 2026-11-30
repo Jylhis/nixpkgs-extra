@@ -49,6 +49,10 @@ Through the [NUR](https://github.com/nix-community/NUR), from `nur.nix`:
   `nur.repos.jylhis.modules.homeManager.<name>`
 - the overlay: `nur.repos.jylhis.overlays.default`
 
+To test a checkout through NUR's `repoOverrides`, import `nur.nix`, not the
+repository root: `jylhis = import ./nixpkgs-extra/nur.nix { inherit pkgs; };`.
+The root `default.nix` keeps the packages under `packages`.
+
 ### Binary cache
 
 CI pushes builds to the `jylhis-extra` Cachix cache:
