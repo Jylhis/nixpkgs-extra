@@ -74,7 +74,6 @@ Option references: [NixOS modules](docs/nixos-options.md),
 <!-- BEGIN PACKAGES -->
 ### AI tools
 
-- [`bifrost`](packages/bifrost/package.nix): Go LLM gateway with a web UI, governance and observability plugins ([homepage](https://github.com/maximhq/bifrost))
 - [`ds4`](packages/ds4/package.nix): Native DeepSeek V4 inference engine with a Strix Halo ROCm backend ([homepage](https://github.com/antirez/ds4))
 - [`mem0-server`](packages/mem0-server/package.nix): Self-hosted mem0 REST API server ([homepage](https://github.com/mem0ai/mem0/tree/main/server))
 - [`mem0ai`](packages/mem0ai/package.nix): Long-term memory layer for AI agents ([homepage](https://github.com/mem0ai/mem0))

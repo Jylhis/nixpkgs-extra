@@ -15,7 +15,6 @@
   config,
   lib,
   pkgs,
-  extraPkgs,
   ...
 }:
 let
@@ -360,12 +359,7 @@ in
 
     llamaSwapPackage = lib.mkPackageOption pkgs "llama-swap" { };
 
-    bifrostPackage = lib.mkOption {
-      type = lib.types.package;
-      default = extraPkgs.bifrost;
-      defaultText = lib.literalExpression "pkgs.bifrost";
-      description = "The Bifrost gateway package.";
-    };
+    bifrostPackage = lib.mkPackageOption pkgs "bifrost" { };
 
     models = lib.mkOption {
       type = lib.types.attrsOf modelType;

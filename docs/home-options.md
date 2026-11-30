@@ -3837,7 +3837,7 @@ attribute set of string
 
 
 
-The Bifrost gateway package\.
+The bifrost package to use\.
 
 
 
