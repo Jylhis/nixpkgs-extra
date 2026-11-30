@@ -1,10 +1,11 @@
 # Arize Phoenix (`phoenix serve`): self-hosted LLM observability, packaged from
 # the upstream PyPI wheel, which already carries the built React UI.
 #
-# Phoenix pins several libraries newer than the locked nixpkgs and needs a few
-# that nixpkgs lacks (sqlean, bashkit); those are defined inline from their
-# own wheels, as in ../openviking-server. sqlalchemy stays on nixpkgs' 2.0
-# (upstream asks 2.1), which migrates and serves fine.
+# Phoenix needs libraries nixpkgs lacks (sqlean, bashkit) or ships older
+# (graphql-core, strawberry-graphql, sqlglot, fastapi, fastmcp-slim);
+# those are defined inline from their own wheels, as in ../openviking-server.
+# sqlalchemy stays on nixpkgs' 2.0 (upstream asks 2.1), which migrates and
+# serves fine.
 #
 # The wheels are tied to CPython 3.14 (`cp314`) and x86_64 glibc; when
 # nixpkgs moves python3, `pythonImportsCheck` fails and the tags need a bump.
@@ -77,14 +78,6 @@ let
     imports = [ "graphql" ];
   };
 
-  cross-web = mkWheel {
-    pname = "cross-web";
-    version = "0.7.0";
-    url = "https://files.pythonhosted.org/packages/7a/4a/78b52ec2edcbd9b123638f4e0421fd8699ebe653ebf63ac5f82abd2665bc/cross_web-0.7.0-py3-none-any.whl";
-    hash = "sha256-3eqb48aLSOrxZWGEelgxpVl4aUnFRLNwFDLgCk6NGdk=";
-    deps = [ py.typing-extensions ];
-  };
-
   strawberry-graphql = mkWheel {
     pname = "strawberry-graphql";
     version = "0.335.0";
@@ -92,7 +85,7 @@ let
     hash = "sha256-2396uryUU2fIG/w5NsWxoHGAIfxvm0EzSLptmKX/hg0=";
     deps = [
       graphql-core
-      cross-web
+      py.cross-web
       py.typing-extensions
       py.python-dateutil
       py.packaging
@@ -125,7 +118,75 @@ let
     imports = [ "fastapi" ];
   };
 
-  # pydantic-ai 2.52 imports newer beta types than nixpkgs' anthropic 1.6.
+  # nixpkgs' fastmcp-slim is 3.x and marked broken with mcp 2, so Phoenix
+  # takes upstream's 4.x.
+  fastmcp-slim =
+    let
+      kvExtras =
+        py.py-key-value-aio.optional-dependencies.filetree
+        ++ py.py-key-value-aio.optional-dependencies.keyring
+        ++ py.py-key-value-aio.optional-dependencies.memory;
+      client =
+        (with py; [
+          authlib
+          exceptiongroup
+          httpx2
+          opentelemetry-api
+          py-key-value-aio
+          starlette
+        ])
+        ++ kvExtras
+        ++ [
+          py.mcp
+          py.mcp-types
+        ];
+      server =
+        (with py; [
+          authlib
+          cyclopts
+          griffelib
+          joserfc
+          jsonref
+          jsonschema-path
+          openapi-pydantic
+          packaging
+          py-key-value-aio
+          pyperclip
+          python-multipart
+          pyyaml
+          starlette
+          uncalled-for
+          uvicorn
+          watchfiles
+          websockets
+        ])
+        ++ kvExtras;
+    in
+    (mkWheel {
+      pname = "fastmcp-slim";
+      version = "4.0.0";
+      url = "https://files.pythonhosted.org/packages/2c/4b/7bc65d74cc93684ec8b10d49a51fa14c5e4aa3a08120c7001a85bd2a159a/fastmcp_slim-4.0.0-py3-none-any.whl";
+      hash = "sha256-dSWa2AM68BH5JvS5nNqc4IC3hT+YMdOPIFajkpCOEcI=";
+      deps =
+        (with py; [
+          platformdirs
+          pydantic-settings
+          python-dotenv
+          rich
+          typing-extensions
+        ])
+        ++ client
+        ++ server;
+      imports = [ "fastmcp" ];
+    }).overridePythonAttrs
+      (old: {
+        passthru = (old.passthru or { }) // {
+          optional-dependencies = { inherit client server; };
+        };
+      });
+
+  # Phoenix declares anthropic <2; nixpkgs is at 2.x. 1.9.0 also meets
+  # pydantic-ai-slim's anthropic>=1.9.0.
   anthropic = py.anthropic.overridePythonAttrs (old: rec {
     version = "1.9.0";
     pyproject = null;
@@ -143,137 +204,10 @@ let
     };
   });
 
-  # Tool-annotation types phoenix.server.mcp imports; fastmcp 4 split them out
-  # of `mcp`. Phoenix gets nixpkgs' fastmcp 3, which still uses `mcp.types`.
-  mcp-types = mkWheel {
-    pname = "mcp-types";
-    version = "2.0.0";
-    url = "https://files.pythonhosted.org/packages/f5/4c/c78d78c3d52b0ac594ad7cc8ef5972adfe070e3597a8a4c6ce0cd39196ea/mcp_types-2.0.0-py3-none-any.whl";
-    hash = "sha256-ay3nl8onl/Vot5Up4bJZSONN5RG8wL2C/vEDmm0bjrA=";
-    deps = with py; [
-      pydantic
-      typing-extensions
-    ];
-    imports = [ "mcp_types" ];
-  };
-
-  # phoenix.db.engines reaches into Connection._thread, which exists from 0.22
-  # (nixpkgs: 0.21); without it the database never opens.
-  aiosqlite = mkWheel {
-    pname = "aiosqlite";
-    version = "0.22.1";
-    url = "https://files.pythonhosted.org/packages/00/b7/e3bf5133d697a08128598c8d0abc5e16377b51465a33756de24fa7dee953/aiosqlite-0.22.1-py3-none-any.whl";
-    hash = "sha256-IcAC6xOCP610AZbFounY5i9iQ72efkofh/teROy0/Os=";
-    imports = [ "aiosqlite" ];
-  };
-
-  # MCP 2 stack: fastmcp-slim 4 needs mcp 2 (nixpkgs: fastmcp 3 on mcp 1.29),
-  # whose tool types Phoenix passes around (`mcp_types`).
-  mcp = mkWheel {
-    pname = "mcp";
-    version = "2.0.0";
-    url = "https://files.pythonhosted.org/packages/67/72/7d7897418912c1d12e87556630dfb7bf0eac71160e9bef8b447960804ee3/mcp-2.0.0-py3-none-any.whl";
-    hash = "sha256-HLTHXS0se4wddWNV5dgqOfKCLMfxPiKiBR18o1kjSdY=";
-    deps =
-      (with py; [
-        anyio
-        httpx2
-        jsonschema
-        opentelemetry-api
-        pydantic
-        pyjwt
-        python-multipart
-        sse-starlette
-        starlette
-        typing-extensions
-        typing-inspection
-        uvicorn
-      ])
-      ++ [ mcp-types ];
-    imports = [ "mcp" ];
-  };
-
-  fastmcp-slim = mkWheel {
-    pname = "fastmcp-slim";
-    version = "4.0.0";
-    url = "https://files.pythonhosted.org/packages/2c/4b/7bc65d74cc93684ec8b10d49a51fa14c5e4aa3a08120c7001a85bd2a159a/fastmcp_slim-4.0.0-py3-none-any.whl";
-    hash = "sha256-dSWa2AM68BH5JvS5nNqc4IC3hT+YMdOPIFajkpCOEcI=";
-    deps =
-      (with py; [
-        authlib
-        cyclopts
-        exceptiongroup
-        griffelib
-        httpx2
-        joserfc
-        jsonref
-        jsonschema-path
-        openapi-pydantic
-        opentelemetry-api
-        packaging
-        platformdirs
-        py-key-value-aio
-        pydantic-settings
-        pyperclip
-        python-dotenv
-        python-multipart
-        pyyaml
-        rich
-        starlette
-        typing-extensions
-        uncalled-for
-        uvicorn
-        watchfiles
-        websockets
-      ])
-      ++ [
-        mcp
-        mcp-types
-      ];
-    imports = [ "fastmcp" ];
-  };
-
-  pydantic-graph = mkWheel {
-    pname = "pydantic-graph";
-    version = "2.53.0";
-    url = "https://files.pythonhosted.org/packages/5c/07/6c5a2e57aad764dd81f8a8552b47ad88c598108c6794f703fe919a31bf26/pydantic_graph-2.53.0-py3-none-any.whl";
-    hash = "sha256-SNcP16/+FfM3c6dLllerlEJWlyXZ5nJjrDo7ld6J9xQ=";
-    deps = with py; [
-      anyio
-      logfire-api
-      pydantic
-      typing-inspection
-    ];
-  };
-
-  # Upstream asks >= 2.53 with several extras; their dependencies are listed
-  # explicitly.
-  pydantic-ai-slim = mkWheel {
-    pname = "pydantic-ai-slim";
-    version = "2.53.0";
-    url = "https://files.pythonhosted.org/packages/ca/6d/af87099ae2338e5bc3fae90734ef5a2121d4d582060a88a297bd109863b3/pydantic_ai_slim-2.53.0-py3-none-any.whl";
-    hash = "sha256-l5+1VTzDK6+fOq7/eoPBnWzm0ZwChPXNVAh7yYcLJSI=";
-    deps =
-      (with py; [
-        anyio
-        boto3
-        genai-prices
-        google-genai
-        griffelib
-        httpx2
-        openai
-        opentelemetry-api
-        pydantic
-        starlette
-        tiktoken
-        typing-inspection
-      ])
-      ++ [
-        anthropic
-        fastmcp-slim
-        pydantic-graph
-      ];
-    imports = [ "pydantic_ai" ];
+  # nixpkgs' pydantic-ai-slim takes fastmcp-slim (3.x, broken with mcp 2) and
+  # anthropic as arguments; both are replaced by Phoenix's.
+  pydantic-ai-slim = py.pydantic-ai-slim.override {
+    inherit fastmcp-slim anthropic;
   };
 
   # Sandbox interpreter for the MCP "code mode" (imported lazily).
@@ -332,6 +266,7 @@ py.buildPythonApplication (finalAttrs: {
       authlib
       cachetools
       certifi
+      aiosqlite
       email-validator
       grpc-interceptor
       grpcio
@@ -368,16 +303,23 @@ py.buildPythonApplication (finalAttrs: {
       uvicorn
       wrapt
     ])
+    ++ (
+      let
+        extras = pydantic-ai-slim.optional-dependencies;
+      in
+      extras.anthropic ++ extras.bedrock ++ extras.google ++ extras.mcp ++ extras.openai
+    )
+    ++ fastmcp-slim.optional-dependencies.client
+    ++ fastmcp-slim.optional-dependencies.server
     ++ [
-      aiosqlite
+      anthropic
       fastmcp-slim
       pydantic-ai-slim
-      anthropic
       arize-phoenix-sqlean
       bashkit
       fastapi
       graphql-core
-      mcp-types
+      py.mcp-types
       pydantic-monty
       sqlglot
       strawberry-graphql
