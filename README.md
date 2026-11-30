@@ -164,6 +164,13 @@ micromamba and others), and the binary cache no longer covers it.
 { nixpkgs.overlays = [ nixpkgs-extra.overlays.overrides ]; }
 ```
 
+With it, `ladybugdb` takes extensions at build time instead of downloading
+them with `INSTALL`:
+
+```nix
+pkgs.ladybugdb.withExtensions (e: [ e.fts e.json ])
+```
+
 The `llm-agents.*` entries replace packages of
 [numtide/llm-agents.nix](https://github.com/numtide/llm-agents.nix) inside
 `pkgs.llm-agents`. Apply `overlays.llm-agents` after llm-agents'
@@ -183,6 +190,7 @@ The `llm-agents.*` entries replace packages of
 - [`cf-vault`](overrides/cf-vault.nix): cf-vault 0.0.22 (nixpkgs has 0.0.18); later tags need Go 1.27.
 - [`grafanaPlugins`](overrides/grafanaPlugins.nix): grafanaPlugins with marcusolsson-treemap-panel, missing next to its marcusolsson siblings.
 - [`haxePackages`](overrides/haxePackages.nix): haxePackages with hxcpp 4.3.171 (nixpkgs has 4.1.15, too old for lime 8.x).
+- [`ladybugdb`](overrides/ladybugdb.nix): ladybugdb 0.23.0 (nixpkgs has 0.17.1) with `withExtensions`, which links chosen extensions (json, fts, vector, neo4j) into lbug and liblbug.
 - [`librepo`](overrides/librepo.nix): librepo with HTML API docs (doc output), separate debug info and FindLibrepo.cmake.
 - [`libsolv`](overrides/libsolv.nix): libsolv with Debian repository support (deb2solv, testcase Debian solving).
 - [`llm-agents.agentsview`](llm-agents-overrides/agentsview.nix): agentsview with its `cmd/agentsview` Go tests run at build time (llm-agents skips them).

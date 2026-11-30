@@ -104,7 +104,17 @@ let
     lib.concatMapAttrs (
       name: value:
       if lib.isDerivation value then
-        { "override-${name}" = value; }
+        {
+          "override-${name}" = value;
+        }
+        // lib.mapAttrs' (test: drv: lib.nameValuePair "override-${name}-${test}" drv) (
+          lib.filterAttrs (
+            test: drv:
+            lib.isDerivation drv
+            && lib.meta.availableOn pkgs.stdenv.hostPlatform drv
+            && drv.drvPath != (pkgs.${name}.passthru.tests.${test} or { drvPath = null; }).drvPath
+          ) (value.passthru.tests or { })
+        )
       else
         lib.mapAttrs' (member: drv: lib.nameValuePair "override-${name}-${member}" drv) (
           changedMembers name value
