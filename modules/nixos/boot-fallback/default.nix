@@ -139,6 +139,8 @@ let
   };
 in
 {
+  imports = [ ../../common.nix ];
+
   options.boot.fallbackBoot = {
     enable = lib.mkEnableOption (
       "automatic revert to the last known-good NixOS generation on a failed or "

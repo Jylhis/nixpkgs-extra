@@ -42,6 +42,8 @@ let
   };
 in
 {
+  imports = [ ../../common.nix ];
+
   options.programs.open-code-review = {
     enable = lib.mkEnableOption "Open Code Review, the `ocr` code-review CLI";
 

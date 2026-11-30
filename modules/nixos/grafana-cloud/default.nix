@@ -18,6 +18,8 @@ let
   smartEnabled = cfg.metrics.enable && smart.enable;
 in
 {
+  imports = [ ../../common.nix ];
+
   options.services.grafanaCloud = gc.mkOptions { inherit pkgs; };
 
   config = lib.mkIf cfg.enable {

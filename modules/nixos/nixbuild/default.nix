@@ -8,6 +8,8 @@ let
   cfg = config.services.nixbuild;
 in
 {
+  imports = [ ../../common.nix ];
+
   options.services.nixbuild = {
     enable = lib.mkEnableOption "nixbuild.net remote builder";
     privateKeyFile = lib.mkOption {

@@ -129,6 +129,8 @@ let
   };
 in
 {
+  imports = [ ../../common.nix ];
+
   options.services.backupFreshness = {
     enable = lib.mkEnableOption "a periodic check that every backup job ran and succeeded recently";
 

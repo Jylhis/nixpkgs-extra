@@ -19,6 +19,8 @@ let
   configFile = "${config.xdg.configHome}/alloy/config.alloy";
 in
 {
+  imports = [ ../../common.nix ];
+
   options.services.grafanaCloud = gc.mkOptions {
     inherit pkgs;
     # A workstation usually wants a local OTLP collector for traces; host

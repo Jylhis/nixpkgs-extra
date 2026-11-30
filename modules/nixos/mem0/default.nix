@@ -204,6 +204,8 @@ let
   };
 in
 {
+  imports = [ ../../common.nix ];
+
   options.services.mem0 = {
     enable = lib.mkEnableOption "the self-hosted mem0 memory server";
 

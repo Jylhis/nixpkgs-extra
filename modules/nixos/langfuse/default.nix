@@ -316,6 +316,8 @@ let
     };
 in
 {
+  imports = [ ../../common.nix ];
+
   options.services.langfuse = {
     enable = lib.mkEnableOption "self-hosted Langfuse with native backing services";
 

@@ -16,6 +16,7 @@ let
 in
 {
   imports = [
+    ../../common.nix
     ./tailscale.nix
     ./cloudflare.nix
     ./local-web.nix

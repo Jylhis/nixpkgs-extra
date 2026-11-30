@@ -97,6 +97,8 @@ let
   '';
 in
 {
+  imports = [ ../../common.nix ];
+
   options.services.localWeb = {
     enable = lib.mkEnableOption "*.localhost names for local web UIs";
 

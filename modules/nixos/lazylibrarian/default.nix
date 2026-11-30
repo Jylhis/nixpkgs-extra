@@ -17,6 +17,8 @@ let
   defaultDataDir = "/var/lib/lazylibrarian";
 in
 {
+  imports = [ ../../common.nix ];
+
   options.services.lazylibrarian = {
     enable = lib.mkEnableOption "LazyLibrarian, an ebook, audiobook and magazine downloader";
 

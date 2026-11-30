@@ -176,6 +176,8 @@ let
   };
 in
 {
+  imports = [ ../../common.nix ];
+
   options.hardware.amd-npu = {
     enable = mkEnableOption "AMD NPU (AI Engine) support";
 

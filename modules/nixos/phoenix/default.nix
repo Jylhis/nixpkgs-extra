@@ -117,6 +117,8 @@ let
   };
 in
 {
+  imports = [ ../../common.nix ];
+
   options.services.phoenix = {
     enable = lib.mkEnableOption "self-hosted Arize Phoenix on SQLite";
 

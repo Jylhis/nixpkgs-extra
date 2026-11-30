@@ -110,6 +110,8 @@ let
     ).bin;
 in
 {
+  imports = [ ../../common.nix ];
+
   options.services.opensnitchBaseline = {
     enable = lib.mkEnableOption "baseline OpenSnitch allow rules (loopback, system services, Nix caches)";
 

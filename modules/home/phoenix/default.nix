@@ -65,6 +65,8 @@ let
       { phoenix-harness-tracing = cfg.claudePluginPackage; };
 in
 {
+  imports = [ ../../common.nix ];
+
   options.programs.phoenix = {
     enable = lib.mkEnableOption ''
       Phoenix tracing of every enabled AI process. Sends prompts, model

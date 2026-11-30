@@ -27,24 +27,8 @@ let
   overrideSet = import ./overrides { inherit lib; };
   overriddenPkgs = pkgs.extend overrideSet.overlay;
 
-  # Every module gets this repo's packages, built against the module's own
-  # pkgs, as `extraPkgs`, so `package` options have a default without the
-  # overlay. The key deduplicates it when several of our modules are imported.
-  common = {
-    key = "nixpkgs-extra/common";
-    imports = [
-      (
-        { pkgs, ... }:
-        {
-          _module.args = {
-            extraPkgs = (packagesFor pkgs).packages;
-            inherit extraLib;
-          };
-        }
-      )
-    ];
-  };
-
+  # Modules are exported as paths, as NUR asks, so the module system
+  # deduplicates one imported twice. Each imports modules/common.nix itself.
   discover =
     kind:
     let
@@ -56,15 +40,8 @@ let
           ) (builtins.readDir dir)
         )
       );
-      modules = lib.genAttrs names (name: {
-        key = "nixpkgs-extra/${kind}/${name}";
-        imports = [
-          common
-          (dir + "/${name}")
-        ];
-      });
     in
-    modules // { default.imports = lib.attrValues modules; };
+    lib.genAttrs names (name: dir + "/${name}") // { default = dir + "/default.nix"; };
 in
 {
   lib = extraLib;

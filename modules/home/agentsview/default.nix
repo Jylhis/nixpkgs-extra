@@ -179,6 +179,8 @@ let
   };
 in
 {
+  imports = [ ../../common.nix ];
+
   options.services.agentsview = {
     enable = lib.mkEnableOption "the agentsview session browser as a user service";
 

@@ -16,6 +16,8 @@ let
   fqdn = "${config.networking.hostName}.localhost";
 in
 {
+  imports = [ ../../common.nix ];
+
   options.services.localMail = {
     enable = lib.mkEnableOption "local mailboxes (Postfix on loopback, <user>@<host>.localhost)";
 

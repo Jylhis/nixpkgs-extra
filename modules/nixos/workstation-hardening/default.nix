@@ -45,6 +45,8 @@ let
     };
 in
 {
+  imports = [ ../../common.nix ];
+
   options.security.workstationHardening = {
     enable = lib.mkEnableOption "low-cost hardening for single-user workstations";
 

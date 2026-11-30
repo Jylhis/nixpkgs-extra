@@ -349,6 +349,8 @@ let
   grc = cfg.gatewayResourceControl;
 in
 {
+  imports = [ ../../common.nix ];
+
   options.services.llamaServers = {
     enable = lib.mkEnableOption "the per-user local model stack (llama-swap behind the Bifrost gateway)";
 

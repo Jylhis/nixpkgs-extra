@@ -61,6 +61,8 @@ let
   '';
 in
 {
+  imports = [ ../../common.nix ];
+
   options.services.powerPolicy = {
     enable = lib.mkEnableOption "the full/weak/battery power-source policy";
 

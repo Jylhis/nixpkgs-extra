@@ -205,6 +205,8 @@ let
   );
 in
 {
+  imports = [ ../../common.nix ];
+
   options.services.localLlm = {
     enable = lib.mkEnableOption "a local OpenAI-compatible model stack (llama-swap with chat, embedding and rerank servers)";
 

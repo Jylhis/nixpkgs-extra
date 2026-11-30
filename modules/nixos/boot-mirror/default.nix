@@ -58,6 +58,8 @@ let
   };
 in
 {
+  imports = [ ../../common.nix ];
+
   config = lib.mkIf (config.boot.loader.grub.mirroredBoots != [ ]) {
     systemd.services.boot-mirror-check = {
       description = "Check mirrored-boot ESPs are mounted and current";

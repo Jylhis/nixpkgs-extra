@@ -21,6 +21,8 @@ let
   stateDir = "/var/lib/openviking";
 in
 {
+  imports = [ ../../common.nix ];
+
   options.services.openviking-server = (ov.commonServiceOptions { inherit extraPkgs; }) // {
     enable = lib.mkEnableOption "the OpenViking context-filesystem server";
 

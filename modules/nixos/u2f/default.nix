@@ -17,6 +17,8 @@ let
   cfg = config.security.u2fKey;
 in
 {
+  imports = [ ../../common.nix ];
+
   options.security.u2fKey = {
     enable = lib.mkEnableOption "U2F hardware key as an alternative authentication factor";
 

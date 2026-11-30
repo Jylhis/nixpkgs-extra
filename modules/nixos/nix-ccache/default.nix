@@ -12,6 +12,8 @@ let
   cfg = config.programs.nix-ccache;
 in
 {
+  imports = [ ../../common.nix ];
+
   options.programs.nix-ccache = {
     enable = lib.mkEnableOption "the nix-ccache ELF shim for sandboxed Nix builds";
 

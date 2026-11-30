@@ -247,6 +247,8 @@ let
   '';
 in
 {
+  imports = [ ../../common.nix ];
+
   options.programs.openviking-server = (ov.commonServiceOptions { inherit extraPkgs; }) // {
     enable = lib.mkEnableOption "the per-user OpenViking context-filesystem server";
 

@@ -157,6 +157,7 @@ packageChecks
   check-meta = callCheck ./check-meta.nix;
   maintainers = callCheck ./maintainers.nix;
   module-options = callCheck ./module-options.nix;
+  module-exports = callCheck ./module-exports.nix;
   parse = callCheck ./parse.nix;
   upstream-targets = callCheck ./upstream-targets.nix;
   # Builds lint-commits, running its Go tests.
