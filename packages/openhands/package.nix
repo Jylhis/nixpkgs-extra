@@ -86,15 +86,6 @@ let
       pythonImportsCheck = [ ];
     };
 
-  # agent-client-protocol: the SDK needs >=0.12.1,<0.13, newer than nixpkgs.
-  agent-client-protocol = mkWheel {
-    pname = "agent-client-protocol";
-    version = "0.12.1";
-    url = "https://files.pythonhosted.org/packages/21/61/0a2186c8ca53cf464767d4c4fb7fd9e23f48ce4547c2fa0d1c83a4d52410/agent_client_protocol-0.12.1-py3-none-any.whl";
-    hash = "sha256-qvPMMB7YfZ4sTMuRrf4c1YeENV9s5+UT9Q58ojkYYu8=";
-    deps = [ py.pydantic ];
-  };
-
   # openhands-sdk. lmnr is imported lazily, only with LMNR_* env, so omitted.
   openhands-sdk = mkWheel {
     pname = "openhands-sdk";
@@ -102,7 +93,7 @@ let
     url = "https://files.pythonhosted.org/packages/81/d5/f4aa93b38330f280966faaad78279af618f1b54c79cf6dec88c17fefe8b8/openhands_sdk-1.62.0-py3-none-any.whl";
     hash = "sha256-H/CD9b/2CQxuPwU27S0+r/IUVTbOVMvPUPNWYWdYcGU=";
     deps = [
-      agent-client-protocol
+      py.agent-client-protocol
     ]
     ++ (with py; [
       deprecation
