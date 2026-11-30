@@ -57,7 +57,8 @@ let
       names = lib.optionals (builtins.pathExists dir) (
         lib.attrNames (
           lib.filterAttrs (
-            name: type: type == "directory" && builtins.pathExists (dir + "/${name}/default.nix")
+            name: type:
+            type == "directory" && ((builtins.readDir (dir + "/${name}"))."default.nix" or null) == "regular"
           ) (builtins.readDir dir)
         )
       );

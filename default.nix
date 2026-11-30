@@ -36,12 +36,13 @@ let
       names = lib.optionals (builtins.pathExists dir) (
         lib.attrNames (
           lib.filterAttrs (
-            name: type: type == "directory" && builtins.pathExists (dir + "/${name}/default.nix")
+            name: type:
+            type == "directory" && ((builtins.readDir (dir + "/${name}"))."default.nix" or null) == "regular"
           ) (builtins.readDir dir)
         )
       );
     in
-    lib.genAttrs names (name: dir + "/${name}") // { default = dir + "/default.nix"; };
+    lib.genAttrs names (name: dir + "/${name}/default.nix") // { default = dir + "/default.nix"; };
 in
 {
   lib = extraLib;

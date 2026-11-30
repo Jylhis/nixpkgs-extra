@@ -9,7 +9,8 @@ let
     dir:
     lib.attrNames (
       lib.filterAttrs (
-        name: type: type == "directory" && builtins.pathExists (dir + "/${name}/package.nix")
+        name: type:
+        type == "directory" && ((builtins.readDir (dir + "/${name}"))."package.nix" or null) == "regular"
       ) (builtins.readDir dir)
     );
   overrideNames = dir: (import dir { inherit lib; }).names;

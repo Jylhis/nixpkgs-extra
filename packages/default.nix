@@ -22,7 +22,8 @@ let
 
   names = lib.attrNames (
     lib.filterAttrs (
-      name: type: type == "directory" && builtins.pathExists (./. + "/${name}/package.nix")
+      name: type:
+      type == "directory" && ((builtins.readDir (./. + "/${name}"))."package.nix" or null) == "regular"
     ) (builtins.readDir ./.)
   );
 

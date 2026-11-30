@@ -2,9 +2,11 @@
 let
   entries = builtins.readDir ./.;
   names = builtins.filter (
-    name: entries.${name} == "directory" && builtins.pathExists (./. + "/${name}/default.nix")
+    name:
+    entries.${name} == "directory"
+    && ((builtins.readDir (./. + "/${name}"))."default.nix" or null) == "regular"
   ) (builtins.attrNames entries);
 in
 {
-  imports = map (name: ./. + "/${name}") names;
+  imports = map (name: ./. + "/${name}/default.nix") names;
 }

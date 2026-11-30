@@ -26,7 +26,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/boot-fallback>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/boot-fallback)
+ - [\<nixpkgs-extra/modules/nixos/boot-fallback/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/boot-fallback/default.nix)
 
 
 
@@ -63,7 +63,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/boot-fallback>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/boot-fallback)
+ - [\<nixpkgs-extra/modules/nixos/boot-fallback/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/boot-fallback/default.nix)
 
 
 
@@ -88,7 +88,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/boot-fallback>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/boot-fallback)
+ - [\<nixpkgs-extra/modules/nixos/boot-fallback/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/boot-fallback/default.nix)
 
 
 
@@ -120,7 +120,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -152,7 +152,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -186,7 +186,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -221,7 +221,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -248,7 +248,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -272,7 +272,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -298,7 +298,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -330,7 +330,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -362,7 +362,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -394,7 +394,7 @@ pkgs.ds4.override { gpuTarget = "gfx1150"; }
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -418,7 +418,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -456,7 +456,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -480,7 +480,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -514,7 +514,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -538,7 +538,7 @@ Bind port for ds4-server (` --port `)\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -555,7 +555,7 @@ User account to run ds4-server as\. Must be in the ` render ` and
 string
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -579,7 +579,7 @@ pkgs.fastflowlm
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -606,7 +606,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -638,7 +638,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -665,7 +665,7 @@ one of “gfx1150”, “gfx1151”
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -690,7 +690,7 @@ pkgs.lemonade-server.override { withDesktopApp = config.hardware.amd-npu.lemonad
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -733,7 +733,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -761,7 +761,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -788,7 +788,7 @@ one of “auto”, “on”, “off”
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -812,7 +812,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -836,7 +836,7 @@ Port for the Lemonade server\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -881,7 +881,7 @@ JSON value
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -897,7 +897,7 @@ User account to run the Lemonade server as\.
 string
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -934,7 +934,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -964,7 +964,7 @@ config.hardware.amd-npu.gpuTarget
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -988,7 +988,7 @@ pkgs.vllm-rocm.override { gpuTarget = config.hardware.amd-npu.vllmGpuTarget; }
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -1012,7 +1012,7 @@ pkgs.xrt
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -1037,7 +1037,7 @@ pkgs.xrt-plugin-amdxdna
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/amd-npu>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu)
+ - [\<nixpkgs-extra/modules/nixos/amd-npu/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/amd-npu/default.nix)
 
 
 
@@ -1069,7 +1069,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/nix-ccache>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/nix-ccache)
+ - [\<nixpkgs-extra/modules/nixos/nix-ccache/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/nix-ccache/default.nix)
 
 
 
@@ -1095,7 +1095,7 @@ pkgs.nix-ccache.override { cacheDir = config.programs.ccache.cacheDir; }
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/nix-ccache>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/nix-ccache)
+ - [\<nixpkgs-extra/modules/nixos/nix-ccache/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/nix-ccache/default.nix)
 
 
 
@@ -1127,7 +1127,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/u2f>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/u2f)
+ - [\<nixpkgs-extra/modules/nixos/u2f/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/u2f/default.nix)
 
 
 
@@ -1158,7 +1158,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/u2f>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/u2f)
+ - [\<nixpkgs-extra/modules/nixos/u2f/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/u2f/default.nix)
 
 
 
@@ -1190,7 +1190,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/workstation-hardening>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening)
+ - [\<nixpkgs-extra/modules/nixos/workstation-hardening/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening/default.nix)
 
 
 
@@ -1217,7 +1217,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/workstation-hardening>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening)
+ - [\<nixpkgs-extra/modules/nixos/workstation-hardening/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening/default.nix)
 
 
 
@@ -1252,7 +1252,7 @@ list of absolute path
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/workstation-hardening>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening)
+ - [\<nixpkgs-extra/modules/nixos/workstation-hardening/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening/default.nix)
 
 
 
@@ -1279,7 +1279,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/workstation-hardening>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening)
+ - [\<nixpkgs-extra/modules/nixos/workstation-hardening/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening/default.nix)
 
 
 
@@ -1309,7 +1309,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/workstation-hardening>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening)
+ - [\<nixpkgs-extra/modules/nixos/workstation-hardening/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening/default.nix)
 
 
 
@@ -1334,7 +1334,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/workstation-hardening>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening)
+ - [\<nixpkgs-extra/modules/nixos/workstation-hardening/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening/default.nix)
 
 
 
@@ -1360,7 +1360,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/workstation-hardening>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening)
+ - [\<nixpkgs-extra/modules/nixos/workstation-hardening/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening/default.nix)
 
 
 
@@ -1387,7 +1387,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/workstation-hardening>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening)
+ - [\<nixpkgs-extra/modules/nixos/workstation-hardening/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening/default.nix)
 
 
 
@@ -1416,7 +1416,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/workstation-hardening>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening)
+ - [\<nixpkgs-extra/modules/nixos/workstation-hardening/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening/default.nix)
 
 
 
@@ -1442,7 +1442,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/workstation-hardening>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening)
+ - [\<nixpkgs-extra/modules/nixos/workstation-hardening/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/workstation-hardening/default.nix)
 
 
 
@@ -1474,7 +1474,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/backup-freshness>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/backup-freshness)
+ - [\<nixpkgs-extra/modules/nixos/backup-freshness/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/backup-freshness/default.nix)
 
 
 
@@ -1498,7 +1498,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/backup-freshness>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/backup-freshness)
+ - [\<nixpkgs-extra/modules/nixos/backup-freshness/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/backup-freshness/default.nix)
 
 
 
@@ -1522,7 +1522,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/backup-freshness>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/backup-freshness)
+ - [\<nixpkgs-extra/modules/nixos/backup-freshness/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/backup-freshness/default.nix)
 
 
 
@@ -1558,7 +1558,7 @@ attribute set of (submodule)
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/backup-freshness>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/backup-freshness)
+ - [\<nixpkgs-extra/modules/nixos/backup-freshness/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/backup-freshness/default.nix)
 
 
 
@@ -1582,7 +1582,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/backup-freshness>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/backup-freshness)
+ - [\<nixpkgs-extra/modules/nixos/backup-freshness/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/backup-freshness/default.nix)
 
 
 
@@ -1607,7 +1607,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/backup-freshness>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/backup-freshness)
+ - [\<nixpkgs-extra/modules/nixos/backup-freshness/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/backup-freshness/default.nix)
 
 
 
@@ -1631,7 +1631,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/backup-freshness>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/backup-freshness)
+ - [\<nixpkgs-extra/modules/nixos/backup-freshness/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/backup-freshness/default.nix)
 
 
 
@@ -1655,7 +1655,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/backup-freshness>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/backup-freshness)
+ - [\<nixpkgs-extra/modules/nixos/backup-freshness/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/backup-freshness/default.nix)
 
 
 
@@ -1995,7 +1995,7 @@ attribute set of (submodule)
  - [\<nixpkgs-extra/modules/nixos/expose/local-web\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose/local-web.nix)
  - [\<nixpkgs-extra/modules/nixos/expose/cloudflare\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose/cloudflare.nix)
  - [\<nixpkgs-extra/modules/nixos/expose/tailscale\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose/tailscale.nix)
- - [\<nixpkgs-extra/modules/nixos/expose>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose)
+ - [\<nixpkgs-extra/modules/nixos/expose/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose/default.nix)
 
 
 
@@ -2019,7 +2019,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/expose>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose)
+ - [\<nixpkgs-extra/modules/nixos/expose/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose/default.nix)
 
 
 
@@ -2153,7 +2153,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/expose>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose)
+ - [\<nixpkgs-extra/modules/nixos/expose/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose/default.nix)
 
 
 
@@ -2199,7 +2199,7 @@ signed integer
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/expose>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose)
+ - [\<nixpkgs-extra/modules/nixos/expose/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose/default.nix)
 
 
 
@@ -2233,7 +2233,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/expose>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose)
+ - [\<nixpkgs-extra/modules/nixos/expose/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose/default.nix)
 
 
 
@@ -2394,7 +2394,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/expose>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose)
+ - [\<nixpkgs-extra/modules/nixos/expose/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose/default.nix)
 
 
 
@@ -2420,7 +2420,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/expose>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose)
+ - [\<nixpkgs-extra/modules/nixos/expose/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose/default.nix)
 
 
 
@@ -2446,7 +2446,7 @@ attribute set of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/expose>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose)
+ - [\<nixpkgs-extra/modules/nixos/expose/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/expose/default.nix)
 
 
 
@@ -2567,7 +2567,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -2591,7 +2591,7 @@ pkgs.grafana-alloy
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -2623,7 +2623,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -2658,7 +2658,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -2682,7 +2682,7 @@ attribute set of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -2706,7 +2706,7 @@ strings concatenated with “\\n”
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -2730,7 +2730,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -2762,7 +2762,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -2786,7 +2786,7 @@ list of (submodule)
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -2810,7 +2810,7 @@ attribute set of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -2834,7 +2834,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -2858,7 +2858,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -2890,7 +2890,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -2914,7 +2914,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -2946,7 +2946,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -2970,7 +2970,7 @@ list of (submodule)
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -2994,7 +2994,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3010,7 +3010,7 @@ Prometheus ` job ` label\.
 string
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3034,7 +3034,7 @@ attribute set of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3058,7 +3058,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3094,7 +3094,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3118,7 +3118,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3143,7 +3143,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3178,7 +3178,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3202,7 +3202,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3226,7 +3226,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3250,7 +3250,7 @@ TCP port of the smartctl exporter\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3282,7 +3282,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3306,7 +3306,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3338,7 +3338,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3362,7 +3362,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3386,7 +3386,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3418,7 +3418,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3442,7 +3442,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3474,7 +3474,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3498,7 +3498,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3522,7 +3522,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3554,7 +3554,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud)
+ - [\<nixpkgs-extra/modules/nixos/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/grafana-cloud/default.nix)
 
 
 
@@ -3586,7 +3586,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -3610,7 +3610,7 @@ pkgs.langfuse
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -3634,7 +3634,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -3661,7 +3661,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -3694,7 +3694,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -3718,7 +3718,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -3754,7 +3754,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -3778,7 +3778,7 @@ PostgreSQL port (also selects the socket file for a socket ` host `)\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -3802,7 +3802,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -3826,7 +3826,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -3851,7 +3851,7 @@ absolute path *(read only)*
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -3875,7 +3875,7 @@ absolute path *(read only)*
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -3902,7 +3902,7 @@ attribute set of absolute path *(read only)*
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -3938,7 +3938,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -3963,7 +3963,7 @@ attribute set of (submodule)
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -3987,7 +3987,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4011,7 +4011,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4035,7 +4035,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4069,7 +4069,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4093,7 +4093,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4117,7 +4117,7 @@ Loopback port of the web UI and public API (OTLP at /api/public/otel)\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4141,7 +4141,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4175,7 +4175,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4202,7 +4202,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4229,7 +4229,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4256,7 +4256,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4283,7 +4283,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4310,7 +4310,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4345,7 +4345,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4380,7 +4380,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4412,7 +4412,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4436,7 +4436,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4460,7 +4460,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4484,7 +4484,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/langfuse>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse)
+ - [\<nixpkgs-extra/modules/nixos/langfuse/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/langfuse/default.nix)
 
 
 
@@ -4516,7 +4516,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/lazylibrarian>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/lazylibrarian)
+ - [\<nixpkgs-extra/modules/nixos/lazylibrarian/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/lazylibrarian/default.nix)
 
 
 
@@ -4540,7 +4540,7 @@ pkgs.lazylibrarian
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/lazylibrarian>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/lazylibrarian)
+ - [\<nixpkgs-extra/modules/nixos/lazylibrarian/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/lazylibrarian/default.nix)
 
 
 
@@ -4564,7 +4564,7 @@ absolute path
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/lazylibrarian>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/lazylibrarian)
+ - [\<nixpkgs-extra/modules/nixos/lazylibrarian/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/lazylibrarian/default.nix)
 
 
 
@@ -4599,7 +4599,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/lazylibrarian>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/lazylibrarian)
+ - [\<nixpkgs-extra/modules/nixos/lazylibrarian/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/lazylibrarian/default.nix)
 
 
 
@@ -4623,7 +4623,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/lazylibrarian>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/lazylibrarian)
+ - [\<nixpkgs-extra/modules/nixos/lazylibrarian/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/lazylibrarian/default.nix)
 
 
 
@@ -4647,7 +4647,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/lazylibrarian>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/lazylibrarian)
+ - [\<nixpkgs-extra/modules/nixos/lazylibrarian/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/lazylibrarian/default.nix)
 
 
 
@@ -4671,7 +4671,7 @@ Port of the web UI\. Overrides the port saved in config\.ini\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/lazylibrarian>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/lazylibrarian)
+ - [\<nixpkgs-extra/modules/nixos/lazylibrarian/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/lazylibrarian/default.nix)
 
 
 
@@ -4695,7 +4695,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/lazylibrarian>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/lazylibrarian)
+ - [\<nixpkgs-extra/modules/nixos/lazylibrarian/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/lazylibrarian/default.nix)
 
 
 
@@ -4727,7 +4727,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -4759,7 +4759,7 @@ llama-cpp-vulkan
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -4785,7 +4785,7 @@ unsigned integer, meaning >=0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -4811,7 +4811,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -4835,7 +4835,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -4871,7 +4871,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -4896,7 +4896,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -4920,7 +4920,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -4944,7 +4944,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -4981,7 +4981,7 @@ pkgs.fetchurl {
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5016,7 +5016,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5040,7 +5040,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5064,7 +5064,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5088,7 +5088,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5112,7 +5112,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5138,7 +5138,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5162,7 +5162,7 @@ string *(read only)*
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5193,7 +5193,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5217,7 +5217,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5249,7 +5249,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5273,7 +5273,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5310,7 +5310,7 @@ pkgs.fetchurl {
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5334,7 +5334,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5366,7 +5366,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5390,7 +5390,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5421,7 +5421,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5445,7 +5445,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5481,7 +5481,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5517,7 +5517,7 @@ attribute set of anything
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5541,7 +5541,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5565,7 +5565,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5588,7 +5588,7 @@ attribute set of attribute set of anything *(read only)*
 ` vlm `, ` embedding ` and (when served) ` rerank ` blocks for this stack
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5612,7 +5612,7 @@ Loopback port llama-swap listens on\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5636,7 +5636,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5660,7 +5660,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5699,7 +5699,7 @@ pkgs.fetchurl {
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5723,7 +5723,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5747,7 +5747,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5773,7 +5773,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5797,7 +5797,7 @@ string *(read only)*
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5829,7 +5829,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5861,7 +5861,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5893,7 +5893,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-llm>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm)
+ - [\<nixpkgs-extra/modules/nixos/local-llm/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-llm/default.nix)
 
 
 
@@ -5925,7 +5925,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-mail>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-mail)
+ - [\<nixpkgs-extra/modules/nixos/local-mail/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-mail/default.nix)
 
 
 
@@ -5958,7 +5958,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-mail>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-mail)
+ - [\<nixpkgs-extra/modules/nixos/local-mail/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-mail/default.nix)
 
 
 
@@ -5990,7 +5990,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-web>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-web)
+ - [\<nixpkgs-extra/modules/nixos/local-web/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-web/default.nix)
 
 
 
@@ -6029,7 +6029,7 @@ attribute set of (submodule)
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-web>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-web)
+ - [\<nixpkgs-extra/modules/nixos/local-web/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-web/default.nix)
 
 
 
@@ -6053,7 +6053,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-web>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-web)
+ - [\<nixpkgs-extra/modules/nixos/local-web/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-web/default.nix)
 
 
 
@@ -6077,7 +6077,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-web>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-web)
+ - [\<nixpkgs-extra/modules/nixos/local-web/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-web/default.nix)
 
 
 
@@ -6101,7 +6101,7 @@ strings concatenated with “\\n”
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-web>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-web)
+ - [\<nixpkgs-extra/modules/nixos/local-web/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-web/default.nix)
 
 
 
@@ -6125,7 +6125,7 @@ signed integer
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-web>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-web)
+ - [\<nixpkgs-extra/modules/nixos/local-web/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-web/default.nix)
 
 
 
@@ -6149,7 +6149,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-web>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-web)
+ - [\<nixpkgs-extra/modules/nixos/local-web/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-web/default.nix)
 
 
 
@@ -6165,7 +6165,7 @@ Link text on the index page\.
 string
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/local-web>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-web)
+ - [\<nixpkgs-extra/modules/nixos/local-web/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/local-web/default.nix)
 
 
 
@@ -6197,7 +6197,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6221,7 +6221,7 @@ pkgs.mem0-server
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6247,7 +6247,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6273,7 +6273,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6300,7 +6300,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6326,7 +6326,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6350,7 +6350,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6378,7 +6378,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6402,7 +6402,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6426,7 +6426,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6453,7 +6453,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6477,7 +6477,7 @@ if createLocally then config.services.postgresql.settings.port else 5432
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6501,7 +6501,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6527,7 +6527,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6561,7 +6561,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6585,7 +6585,7 @@ integer between 1 and 16000 (both inclusive)
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6601,7 +6601,7 @@ Embedding model name\.
 string
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6626,7 +6626,7 @@ one of “openai”, “gemini”
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6662,7 +6662,7 @@ attribute set of anything
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6686,7 +6686,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6712,7 +6712,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6746,7 +6746,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6762,7 +6762,7 @@ LLM model name\.
 string
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6787,7 +6787,7 @@ one of “openai”, “anthropic”, “gemini”
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6823,7 +6823,7 @@ attribute set of anything
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6847,7 +6847,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6871,7 +6871,7 @@ Port of the REST server\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6897,7 +6897,7 @@ attribute set of anything
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/mem0>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0)
+ - [\<nixpkgs-extra/modules/nixos/mem0/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/mem0/default.nix)
 
 
 
@@ -6929,7 +6929,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/nixbuild>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/nixbuild)
+ - [\<nixpkgs-extra/modules/nixos/nixbuild/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/nixbuild/default.nix)
 
 
 
@@ -6953,7 +6953,7 @@ signed integer
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/nixbuild>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/nixbuild)
+ - [\<nixpkgs-extra/modules/nixos/nixbuild/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/nixbuild/default.nix)
 
 
 
@@ -6969,7 +6969,7 @@ Path to the SSH private key for nixbuild\.net authentication
 absolute path
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/nixbuild>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/nixbuild)
+ - [\<nixpkgs-extra/modules/nixos/nixbuild/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/nixbuild/default.nix)
 
 
 
@@ -6996,7 +6996,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/nixbuild>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/nixbuild)
+ - [\<nixpkgs-extra/modules/nixos/nixbuild/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/nixbuild/default.nix)
 
 
 
@@ -7028,7 +7028,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline)
+ - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline/default.nix)
 
 
 
@@ -7061,7 +7061,7 @@ attribute set of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline)
+ - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline/default.nix)
 
 
 
@@ -7102,7 +7102,7 @@ attribute set of (submodule)
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline)
+ - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline/default.nix)
 
 
 
@@ -7126,7 +7126,7 @@ one of “allow”, “deny”
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline)
+ - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline/default.nix)
 
 
 
@@ -7150,7 +7150,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline)
+ - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline/default.nix)
 
 
 
@@ -7174,7 +7174,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline)
+ - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline/default.nix)
 
 
 
@@ -7206,7 +7206,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline)
+ - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline/default.nix)
 
 
 
@@ -7230,7 +7230,7 @@ list of 16 bit unsigned integer; between 0 and 65535 (both inclusive)
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline)
+ - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline/default.nix)
 
 
 
@@ -7246,7 +7246,7 @@ Executable paths the rule applies to\.
 non-empty (list of string)
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline)
+ - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline/default.nix)
 
 
 
@@ -7270,7 +7270,7 @@ list of signed integer
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline)
+ - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline/default.nix)
 
 
 
@@ -7294,7 +7294,7 @@ list of string *(read only)*
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline)
+ - [\<nixpkgs-extra/modules/nixos/opensnitch-baseline/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/opensnitch-baseline/default.nix)
 
 
 
@@ -7326,7 +7326,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server)
+ - [\<nixpkgs-extra/modules/nixos/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server/default.nix)
 
 
 
@@ -7350,7 +7350,7 @@ pkgs.openviking-server
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server)
+ - [\<nixpkgs-extra/modules/nixos/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server/default.nix)
 
 
 
@@ -7384,7 +7384,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server)
+ - [\<nixpkgs-extra/modules/nixos/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server/default.nix)
 
 
 
@@ -7416,7 +7416,7 @@ attribute set of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server)
+ - [\<nixpkgs-extra/modules/nixos/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server/default.nix)
 
 
 
@@ -7441,7 +7441,7 @@ list of absolute path
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server)
+ - [\<nixpkgs-extra/modules/nixos/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server/default.nix)
 
 
 
@@ -7467,7 +7467,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server)
+ - [\<nixpkgs-extra/modules/nixos/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server/default.nix)
 
 
 
@@ -7495,7 +7495,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server)
+ - [\<nixpkgs-extra/modules/nixos/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server/default.nix)
 
 
 
@@ -7520,7 +7520,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server)
+ - [\<nixpkgs-extra/modules/nixos/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server/default.nix)
 
 
 
@@ -7544,7 +7544,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server)
+ - [\<nixpkgs-extra/modules/nixos/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server/default.nix)
 
 
 
@@ -7568,7 +7568,7 @@ TCP port the server binds to (passed as ` --port `)\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server)
+ - [\<nixpkgs-extra/modules/nixos/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/openviking-server/default.nix)
 
 
 
@@ -7600,7 +7600,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix)
+ - [\<nixpkgs-extra/modules/nixos/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix/default.nix)
 
 
 
@@ -7624,7 +7624,7 @@ pkgs.arize-phoenix
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix)
+ - [\<nixpkgs-extra/modules/nixos/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix/default.nix)
 
 
 
@@ -7651,7 +7651,7 @@ only (` IPAddressDeny `)\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix)
+ - [\<nixpkgs-extra/modules/nixos/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix/default.nix)
 
 
 
@@ -7675,7 +7675,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix)
+ - [\<nixpkgs-extra/modules/nixos/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix/default.nix)
 
 
 
@@ -7700,7 +7700,7 @@ absolute path *(read only)*
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix)
+ - [\<nixpkgs-extra/modules/nixos/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix/default.nix)
 
 
 
@@ -7725,7 +7725,7 @@ absolute path *(read only)*
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix)
+ - [\<nixpkgs-extra/modules/nixos/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix/default.nix)
 
 
 
@@ -7749,7 +7749,7 @@ absolute path *(read only)*
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix)
+ - [\<nixpkgs-extra/modules/nixos/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix/default.nix)
 
 
 
@@ -7785,7 +7785,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix)
+ - [\<nixpkgs-extra/modules/nixos/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix/default.nix)
 
 
 
@@ -7824,7 +7824,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix)
+ - [\<nixpkgs-extra/modules/nixos/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix/default.nix)
 
 
 
@@ -7848,7 +7848,7 @@ Port of the web UI, REST API and OTLP/HTTP collector (` /v1/traces `)\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix)
+ - [\<nixpkgs-extra/modules/nixos/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix/default.nix)
 
 
 
@@ -7885,7 +7885,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix)
+ - [\<nixpkgs-extra/modules/nixos/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix/default.nix)
 
 
 
@@ -7909,7 +7909,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix)
+ - [\<nixpkgs-extra/modules/nixos/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/phoenix/default.nix)
 
 
 
@@ -7941,7 +7941,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/power-policy>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy)
+ - [\<nixpkgs-extra/modules/nixos/power-policy/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy/default.nix)
 
 
 
@@ -7965,7 +7965,7 @@ unsigned integer, meaning >=0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/power-policy>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy)
+ - [\<nixpkgs-extra/modules/nixos/power-policy/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy/default.nix)
 
 
 
@@ -8000,7 +8000,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/power-policy>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy)
+ - [\<nixpkgs-extra/modules/nixos/power-policy/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy/default.nix)
 
 
 
@@ -8036,7 +8036,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/power-policy>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy)
+ - [\<nixpkgs-extra/modules/nixos/power-policy/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy/default.nix)
 
 
 
@@ -8061,7 +8061,7 @@ positive integer or floating point number, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/power-policy>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy)
+ - [\<nixpkgs-extra/modules/nixos/power-policy/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy/default.nix)
 
 
 
@@ -8085,7 +8085,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/power-policy>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy)
+ - [\<nixpkgs-extra/modules/nixos/power-policy/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy/default.nix)
 
 
 
@@ -8109,7 +8109,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/power-policy>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy)
+ - [\<nixpkgs-extra/modules/nixos/power-policy/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy/default.nix)
 
 
 
@@ -8133,7 +8133,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/power-policy>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy)
+ - [\<nixpkgs-extra/modules/nixos/power-policy/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy/default.nix)
 
 
 
@@ -8157,7 +8157,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/power-policy>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy)
+ - [\<nixpkgs-extra/modules/nixos/power-policy/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy/default.nix)
 
 
 
@@ -8195,7 +8195,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/power-policy>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy)
+ - [\<nixpkgs-extra/modules/nixos/power-policy/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy/default.nix)
 
 
 
@@ -8211,7 +8211,7 @@ power-profiles-daemon profile while the state is battery\.
 one of “performance”, “balanced”, “power-saver”
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/power-policy>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy)
+ - [\<nixpkgs-extra/modules/nixos/power-policy/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy/default.nix)
 
 
 
@@ -8227,7 +8227,7 @@ power-profiles-daemon profile while the state is full\.
 one of “performance”, “balanced”, “power-saver”
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/power-policy>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy)
+ - [\<nixpkgs-extra/modules/nixos/power-policy/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy/default.nix)
 
 
 
@@ -8243,7 +8243,7 @@ power-profiles-daemon profile while the state is weak\.
 one of “performance”, “balanced”, “power-saver”
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/power-policy>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy)
+ - [\<nixpkgs-extra/modules/nixos/power-policy/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy/default.nix)
 
 
 
@@ -8267,6 +8267,6 @@ string *(read only)*
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/nixos/power-policy>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy)
+ - [\<nixpkgs-extra/modules/nixos/power-policy/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/power-policy/default.nix)
 
 

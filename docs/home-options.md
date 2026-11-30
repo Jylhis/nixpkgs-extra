@@ -24,7 +24,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/open-code-review>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review)
+ - [\<nixpkgs-extra/modules/home/open-code-review/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review/default.nix)
 
 
 
@@ -49,7 +49,7 @@ pkgs.llm-agents.open-code-review
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/open-code-review>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review)
+ - [\<nixpkgs-extra/modules/home/open-code-review/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review/default.nix)
 
 
 
@@ -75,7 +75,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/open-code-review>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review)
+ - [\<nixpkgs-extra/modules/home/open-code-review/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review/default.nix)
 
 
 
@@ -118,7 +118,7 @@ JSON value
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/open-code-review>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review)
+ - [\<nixpkgs-extra/modules/home/open-code-review/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review/default.nix)
 
 
 
@@ -150,7 +150,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/open-code-review>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review)
+ - [\<nixpkgs-extra/modules/home/open-code-review/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review/default.nix)
 
 
 
@@ -174,7 +174,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/open-code-review>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review)
+ - [\<nixpkgs-extra/modules/home/open-code-review/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review/default.nix)
 
 
 
@@ -191,7 +191,7 @@ for example a file holding an API key header\.
 string
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/open-code-review>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review)
+ - [\<nixpkgs-extra/modules/home/open-code-review/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review/default.nix)
 
 
 
@@ -217,7 +217,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/open-code-review>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review)
+ - [\<nixpkgs-extra/modules/home/open-code-review/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review/default.nix)
 
 
 
@@ -252,7 +252,7 @@ attribute set of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/open-code-review>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review)
+ - [\<nixpkgs-extra/modules/home/open-code-review/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review/default.nix)
 
 
 
@@ -276,7 +276,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/open-code-review>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review)
+ - [\<nixpkgs-extra/modules/home/open-code-review/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review/default.nix)
 
 
 
@@ -308,7 +308,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/open-code-review>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review)
+ - [\<nixpkgs-extra/modules/home/open-code-review/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review/default.nix)
 
 
 
@@ -343,7 +343,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/open-code-review>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review)
+ - [\<nixpkgs-extra/modules/home/open-code-review/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review/default.nix)
 
 
 
@@ -367,7 +367,7 @@ Loopback port of the viewer\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/open-code-review>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review)
+ - [\<nixpkgs-extra/modules/home/open-code-review/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/open-code-review/default.nix)
 
 
 
@@ -399,7 +399,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -423,7 +423,7 @@ pkgs.openviking-server
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -458,7 +458,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -492,7 +492,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -520,7 +520,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -554,7 +554,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -578,7 +578,7 @@ submodule
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -607,7 +607,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -631,7 +631,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -657,7 +657,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -681,7 +681,7 @@ null or (positive integer, meaning >0)
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -707,7 +707,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -731,7 +731,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -755,7 +755,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -771,7 +771,7 @@ Model id at the fallback endpoint\.
 string
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -795,7 +795,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -819,7 +819,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -845,7 +845,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -869,7 +869,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -893,7 +893,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -925,7 +925,7 @@ attribute set of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -950,7 +950,7 @@ list of absolute path
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -984,7 +984,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1009,7 +1009,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1033,7 +1033,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1057,7 +1057,7 @@ TCP port the server binds to (passed as ` --port `)\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1082,7 +1082,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1106,7 +1106,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1132,7 +1132,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1158,7 +1158,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1182,7 +1182,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1206,7 +1206,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1230,7 +1230,7 @@ attribute set
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1246,7 +1246,7 @@ Model id at the fallback endpoint\.
 string
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1270,7 +1270,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1294,7 +1294,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1318,7 +1318,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1342,7 +1342,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1367,7 +1367,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1394,7 +1394,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1410,7 +1410,7 @@ Full rerank endpoint URL (the client POSTs to this exact URL)\.
 string
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1434,7 +1434,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1459,7 +1459,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1475,7 +1475,7 @@ Rerank model id\.
 string
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1499,7 +1499,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1523,7 +1523,7 @@ attribute set
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1547,7 +1547,7 @@ submodule
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1571,7 +1571,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1597,7 +1597,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1623,7 +1623,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1647,7 +1647,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1671,7 +1671,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1695,7 +1695,7 @@ attribute set
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1711,7 +1711,7 @@ Model id at the fallback endpoint\.
 string
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1735,7 +1735,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1759,7 +1759,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1783,7 +1783,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1807,7 +1807,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1832,7 +1832,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1857,7 +1857,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/openviking-server>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server)
+ - [\<nixpkgs-extra/modules/home/openviking-server/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/openviking-server/default.nix)
 
 
 
@@ -1890,7 +1890,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix)
+ - [\<nixpkgs-extra/modules/home/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix/default.nix)
 
 
 
@@ -1914,7 +1914,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix)
+ - [\<nixpkgs-extra/modules/home/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix/default.nix)
 
 
 
@@ -1942,7 +1942,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix)
+ - [\<nixpkgs-extra/modules/home/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix/default.nix)
 
 
 
@@ -1967,7 +1967,7 @@ config.programs.phoenix.claudePluginPackage.passthru.codexNotify
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix)
+ - [\<nixpkgs-extra/modules/home/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix/default.nix)
 
 
 
@@ -1991,7 +1991,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix)
+ - [\<nixpkgs-extra/modules/home/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix/default.nix)
 
 
 
@@ -2025,7 +2025,7 @@ attribute set of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix)
+ - [\<nixpkgs-extra/modules/home/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix/default.nix)
 
 
 
@@ -2046,7 +2046,7 @@ string *(read only)*
 a launcher script that exports the API key and endpoint, then runs ` programs.phoenix.mcpPackage `
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix)
+ - [\<nixpkgs-extra/modules/home/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix/default.nix)
 
 
 
@@ -2070,7 +2070,7 @@ pkgs.phoenix-mcp
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix)
+ - [\<nixpkgs-extra/modules/home/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix/default.nix)
 
 
 
@@ -2094,7 +2094,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix)
+ - [\<nixpkgs-extra/modules/home/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix/default.nix)
 
 
 
@@ -2118,7 +2118,7 @@ config.home.username
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/phoenix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix)
+ - [\<nixpkgs-extra/modules/home/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix/default.nix)
 
 
 
@@ -2150,7 +2150,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2175,7 +2175,7 @@ pkgs.llm-agents.agentsview
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2199,7 +2199,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2235,7 +2235,7 @@ attribute set of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2267,7 +2267,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2291,7 +2291,7 @@ config.services.llamaServers.masterKeyFile
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2315,7 +2315,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2339,7 +2339,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2363,7 +2363,7 @@ config.services.llamaServers.gatewayURL
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2390,7 +2390,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2425,7 +2425,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2449,7 +2449,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2473,7 +2473,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2497,7 +2497,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2522,7 +2522,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2546,7 +2546,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2570,7 +2570,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2594,7 +2594,7 @@ Loopback port of the web UI\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2629,7 +2629,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2660,7 +2660,7 @@ map (p: "${config.home.homeDirectory}/" + p) [
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2687,7 +2687,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2716,7 +2716,7 @@ TOML value
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/agentsview>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview)
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
 
 
 
@@ -2748,7 +2748,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -2772,7 +2772,7 @@ pkgs.grafana-alloy
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -2804,7 +2804,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -2839,7 +2839,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -2863,7 +2863,7 @@ attribute set of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -2887,7 +2887,7 @@ strings concatenated with “\\n”
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -2911,7 +2911,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -2943,7 +2943,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -2967,7 +2967,7 @@ list of (submodule)
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -2991,7 +2991,7 @@ attribute set of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3015,7 +3015,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3039,7 +3039,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3071,7 +3071,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3095,7 +3095,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3127,7 +3127,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3151,7 +3151,7 @@ list of (submodule)
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3175,7 +3175,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3191,7 +3191,7 @@ Prometheus ` job ` label\.
 string
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3215,7 +3215,7 @@ attribute set of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3239,7 +3239,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3275,7 +3275,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3299,7 +3299,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3324,7 +3324,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3359,7 +3359,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3383,7 +3383,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3407,7 +3407,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3431,7 +3431,7 @@ TCP port of the smartctl exporter\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3463,7 +3463,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3487,7 +3487,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3519,7 +3519,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3543,7 +3543,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3567,7 +3567,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3599,7 +3599,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3623,7 +3623,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3655,7 +3655,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3679,7 +3679,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3703,7 +3703,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3735,7 +3735,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/grafana-cloud>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud)
+ - [\<nixpkgs-extra/modules/home/grafana-cloud/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/grafana-cloud/default.nix)
 
 
 
@@ -3767,7 +3767,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -3791,7 +3791,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -3829,7 +3829,7 @@ attribute set of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -3853,7 +3853,7 @@ pkgs.bifrost
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -3877,7 +3877,7 @@ Loopback port of the Bifrost gateway (its own default, 8080, is often taken)\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -3898,7 +3898,7 @@ attribute set of anything *(read only)*
 generated from the catalog options
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -3933,7 +3933,7 @@ attribute set of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -3960,7 +3960,7 @@ null or absolute path or string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -3986,7 +3986,7 @@ false
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4022,7 +4022,7 @@ attribute set of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4060,7 +4060,7 @@ attribute set of list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4084,7 +4084,7 @@ bifrostPort
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4116,7 +4116,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4148,7 +4148,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4172,7 +4172,7 @@ string *(read only)*
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4196,7 +4196,7 @@ string *(read only)*
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4228,7 +4228,7 @@ llama-cpp-vulkan
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4252,7 +4252,7 @@ pkgs.llama-swap
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4287,7 +4287,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4312,7 +4312,7 @@ attribute set of (submodule)
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4337,7 +4337,7 @@ one of “bearer_token”, “api_key”
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4354,7 +4354,7 @@ from\. The runner fills it from ` keyFile ` at start\.
 string
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4370,7 +4370,7 @@ File whose whole content is the upstream key\.
 absolute path
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4386,7 +4386,7 @@ Upstream MCP server URL the gateway fronts\.
 string
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4434,7 +4434,7 @@ attribute set of (submodule)
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4471,7 +4471,7 @@ list of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4503,7 +4503,7 @@ strings concatenated with " "
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4535,7 +4535,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4560,7 +4560,7 @@ if kind == "chat" then "chat" else "resident"
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4586,7 +4586,7 @@ one of “chat”, “embedding”, “reranker”
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4610,7 +4610,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4648,7 +4648,7 @@ pkgs.fetchurl {
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4672,7 +4672,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4699,7 +4699,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4723,7 +4723,7 @@ Unload after this many idle seconds (0 = never)\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4749,7 +4749,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4786,7 +4786,7 @@ attribute set of string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4818,7 +4818,7 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4843,7 +4843,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4867,7 +4867,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4903,7 +4903,7 @@ attribute set of absolute path
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4928,7 +4928,7 @@ string
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4953,7 +4953,7 @@ one of “genai_extension”, “open_inference”, “vercel”
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -4992,7 +4992,7 @@ attribute set of (submodule)
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -5011,7 +5011,7 @@ to the local model’s measured throughput\.
 positive integer, meaning >0
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -5036,7 +5036,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -5060,7 +5060,7 @@ positive integer, meaning >0
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -5094,7 +5094,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -5126,7 +5126,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -5160,7 +5160,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -5195,7 +5195,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -5228,7 +5228,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -5263,7 +5263,7 @@ null
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -5287,7 +5287,7 @@ Loopback port of llama-swap\.
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -5308,7 +5308,7 @@ attribute set of anything *(read only)*
 generated from ` models `
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -5344,7 +5344,7 @@ attribute set of (positive integer, meaning >0)
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
 
@@ -5376,6 +5376,6 @@ true
 ```
 
 *Declared by:*
- - [\<nixpkgs-extra/modules/home/llama-servers>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers)
+ - [\<nixpkgs-extra/modules/home/llama-servers/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/llama-servers/default.nix)
 
 
