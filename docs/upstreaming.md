@@ -24,7 +24,7 @@ only to a package that declares `passthru.upstream = [ "nixpkgs" ]`,
 
 - `openhands`: llm-agents already ships it as `openhands-agent-canvas`.
 - `mem0ai`: a library, and llm-agents requires `meta.mainProgram`.
-- `phoenix-mcp`, `ghidra-mcp`: MCP servers belong in
+- `ghidra-mcp`: MCP servers belong in
   natsukium/mcp-servers-nix.
 - `oryx`: its lockfiles are vendored and refreshed by hand, so it has no
   `updateScript`.

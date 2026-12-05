@@ -1,9 +1,8 @@
 # Shared Phoenix environment for every traced AI process, used by the Home
 # Manager module (modules/home/phoenix) and available to other services as
-# `lib.phoenixEnv`. The names are the ones the Arize
-# coding-harness-tracing hooks and phoenix-mcp read. The key file is read at
-# run time, so no secret enters the store; an unreadable file exports nothing
-# and the hooks fail open.
+# `lib.phoenixEnv`. The names are the ones the Arize coding-harness-tracing
+# hooks read. The key file is read at run time, so no secret enters the store;
+# an unreadable file exports nothing and the hooks fail open.
 { lib }:
 {
   # Non-secret values.

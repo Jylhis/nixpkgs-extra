@@ -134,7 +134,6 @@ Option references: [NixOS modules](docs/nixos-options.md),
 - [`arize-phoenix-evals`](packages/arize-phoenix-evals/package.nix): LLM evaluation tools from Arize Phoenix ([homepage](https://github.com/Arize-ai/phoenix/tree/main/packages/phoenix-evals))
 - [`arize-phoenix-otel`](packages/arize-phoenix-otel/package.nix): OpenTelemetry wrappers for sending traces to Arize Phoenix ([homepage](https://github.com/Arize-ai/phoenix/tree/main/packages/phoenix-otel))
 - [`langfuse`](packages/langfuse/package.nix): Open source LLM engineering platform: observability, evals, prompt management ([homepage](https://langfuse.com))
-- [`phoenix-mcp`](packages/phoenix-mcp/package.nix): Model Context Protocol server for Arize Phoenix ([homepage](https://github.com/Arize-ai/phoenix/tree/main/js/packages/phoenix-mcp))
 
 ### Reverse engineering
 
