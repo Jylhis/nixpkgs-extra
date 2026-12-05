@@ -82,12 +82,9 @@ runCases "home-phoenix" {
     (expect (env.ARIZE_USER_ID == "alice") "user id not rendered")
     (expect (env.ARIZE_LOG_TOOL_CONTENT == "false") "extraEnv not rendered")
   ];
-  mcp-package-default = allOf [
-    (expect (
-      on.programs.phoenix.mcpPackage.pname == "phoenix-mcp"
-    ) "mcpPackage does not default to the phoenix-mcp package")
-    (expect (lib.hasSuffix "-phoenix-mcp-launcher" on.programs.phoenix.mcpCommand) "mcpCommand is not the launcher script")
-  ];
+  mcp-url = expect (
+    on.programs.phoenix.mcpUrl == "http://phoenix.example.org:6006/mcp"
+  ) "mcpUrl is not the endpoint's /mcp";
   plugin-optional = allOf [
     (expect (on.programs.phoenix.claudePluginPackage == null) "plugin package has a default")
     (expect (on.programs.phoenix.codexNotify == null) "codexNotify set without a plugin")

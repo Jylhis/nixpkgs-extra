@@ -2029,11 +2029,14 @@ attribute set of string
 
 
 
-## programs\.phoenix\.mcpCommand
+## programs\.phoenix\.mcpUrl
 
 
 
-Stdio launcher of the Phoenix MCP server for harness MCP configs\.
+MCP endpoint of Phoenix 19 and later (streamable HTTP), for harness
+MCP configs\. The harness sends the API key from
+` programs.phoenix.apiKeyFile ` as an
+` Authorization: Bearer ` header\.
 
 
 
@@ -2043,30 +2046,9 @@ string *(read only)*
 
 
 *Default:*
-a launcher script that exports the API key and endpoint, then runs ` programs.phoenix.mcpPackage `
-
-*Declared by:*
- - [\<nixpkgs-extra/modules/home/phoenix/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/phoenix/default.nix)
-
-
-
-## programs\.phoenix\.mcpPackage
-
-
-
-The Phoenix MCP server\.
-
-
-
-*Type:*
-package
-
-
-
-*Default:*
 
 ```nix
-pkgs.phoenix-mcp
+"${config.programs.phoenix.endpoint}/mcp"
 ```
 
 *Declared by:*

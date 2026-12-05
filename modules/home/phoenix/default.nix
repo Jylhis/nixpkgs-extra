@@ -4,8 +4,8 @@
 #                 hooks), loaded through programs.claude-code.plugins
 #   Codex         the same package's `notify` command, exposed read-only as
 #                 `codexNotify` for the Codex configuration to pass along
-#   MCP           `mcpCommand` is a stdio launcher of the Phoenix MCP server
-#                 for harness MCP configs
+#   MCP           `mcpUrl` is the MCP endpoint Phoenix 19 and later serve
+#                 over HTTP, for harness MCP configs
 #
 # The hooks read PHOENIX_ENDPOINT, PHOENIX_API_KEY and PHOENIX_PROJECT from
 # the environment; a Claude Code wrapper exports them. The key is read from
@@ -15,7 +15,6 @@
   options,
   lib,
   pkgs,
-  extraPkgs,
   extraLib,
   ...
 }:
@@ -65,7 +64,17 @@ let
       { phoenix-harness-tracing = cfg.claudePluginPackage; };
 in
 {
-  imports = [ ../../common.nix ];
+  imports = [
+    ../../common.nix
+    (lib.mkRemovedOptionModule [ "programs" "phoenix" "mcpPackage" ] ''
+      Upstream removed the stdio Phoenix MCP server (@arizeai/phoenix-mcp).
+      Phoenix 19 and later serve MCP over HTTP: use programs.phoenix.mcpUrl.
+    '')
+    (lib.mkRemovedOptionModule [ "programs" "phoenix" "mcpCommand" ] ''
+      Upstream removed the stdio Phoenix MCP server (@arizeai/phoenix-mcp).
+      Phoenix 19 and later serve MCP over HTTP: use programs.phoenix.mcpUrl.
+    '')
+  ];
 
   options.programs.phoenix = {
     enable = lib.mkEnableOption ''
@@ -118,13 +127,6 @@ in
       '';
     };
 
-    mcpPackage = lib.mkOption {
-      type = lib.types.package;
-      default = extraPkgs.phoenix-mcp;
-      defaultText = lib.literalExpression "pkgs.phoenix-mcp";
-      description = "The Phoenix MCP server.";
-    };
-
     codexNotify = lib.mkOption {
       type = lib.types.nullOr lib.types.str;
       default =
@@ -137,16 +139,17 @@ in
       '';
     };
 
-    mcpCommand = lib.mkOption {
+    mcpUrl = lib.mkOption {
       type = lib.types.str;
-      default = "${pkgs.writeShellScript "phoenix-mcp-launcher" ''
-        ${keyExports}
-        ${phoenixEnv.defaultExports { inherit (sharedEnv) PHOENIX_ENDPOINT PHOENIX_PROJECT; }}
-        exec ${lib.getExe cfg.mcpPackage} "$@"
-      ''}";
-      defaultText = lib.literalMD "a launcher script that exports the API key and endpoint, then runs {option}`programs.phoenix.mcpPackage`";
+      default = "${cfg.endpoint}/mcp";
+      defaultText = lib.literalExpression ''"''${config.programs.phoenix.endpoint}/mcp"'';
       readOnly = true;
-      description = "Stdio launcher of the Phoenix MCP server for harness MCP configs.";
+      description = ''
+        MCP endpoint of Phoenix 19 and later (streamable HTTP), for harness
+        MCP configs. The harness sends the API key from
+        {option}`programs.phoenix.apiKeyFile` as an
+        `Authorization: Bearer` header.
+      '';
     };
   };
 
