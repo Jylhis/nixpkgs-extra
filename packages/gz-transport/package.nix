@@ -32,13 +32,13 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "gz-transport";
-  version = "15.1.0";
+  version = "15.2.1";
 
   src = fetchFromGitHub {
     owner = "gazebosim";
     repo = "gz-transport";
     tag = "gz-transport${lib.versions.major finalAttrs.version}_${finalAttrs.version}";
-    hash = "sha256-a+PbuwTZ9zFRAJmnrbqmEpbecoetPat6LiAITP4sV2E=";
+    hash = "sha256-BiwgDEf61tOKg54ZPDwOSLgDHYCGswx0CSoH4+/FJDs=";
   };
 
   strictDeps = true;
