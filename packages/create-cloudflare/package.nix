@@ -12,11 +12,11 @@
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "create-cloudflare";
-  version = "2.74.12";
+  version = "2.75.4";
 
   src = fetchurl {
     url = "https://registry.npmjs.org/create-cloudflare/-/create-cloudflare-${finalAttrs.version}.tgz";
-    hash = "sha256-sKmH7Aa8GdWI5JI9ea5/aCA7R+T3eL7MiNrX+cVFs6Q=";
+    hash = "sha256-Mdo6Zq+xRiWd+VO/JOUHUGN+12P8fP+i9OLWL2jIB0c=";
   };
 
   nativeBuildInputs = [ makeWrapper ];
