@@ -86,7 +86,6 @@ Option references: [NixOS modules](docs/nixos-options.md),
 
 ### AMD NPU
 
-- [`dynamic-dispatch`](packages/dynamic-dispatch/package.nix): Dynamic operator dispatch for AMD Ryzen AI ([homepage](https://github.com/amd/DynamicDispatch))
 - [`fastflowlm`](packages/fastflowlm/package.nix): NPU-optimized LLM runtime for AMD Ryzen AI ([homepage](https://github.com/FastFlowLM/FastFlowLM))
 - [`lemonade-server`](packages/lemonade-server/package.nix): Local AI server with OpenAI-compatible API for NPU/GPU inference ([homepage](https://github.com/lemonade-sdk/lemonade))
 - [`mlir-aie`](packages/mlir-aie/package.nix): MLIR-based toolchain for the AMD AI Engine ([homepage](https://github.com/Xilinx/mlir-aie))

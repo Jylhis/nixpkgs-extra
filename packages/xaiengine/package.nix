@@ -1,5 +1,5 @@
-# AI Engine runtime driver (aie-rt), used by dynamic-dispatch to build NPU
-# transactions. Adapted from robcohen/nixpkgs branch vitis-ai (MIT), rev
+# AI Engine runtime driver (aie-rt) for building AMD NPU transactions.
+# Adapted from robcohen/nixpkgs branch vitis-ai (MIT), rev
 # 9233c639, pkgs/by-name/xa/xaiengine. The pin is a commit on
 # release/main_aig, so updates follow that branch; main-aie has diverged from
 # it, and the xilinx_v* release tags are for the embedded (Versal) driver,

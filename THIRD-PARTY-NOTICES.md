@@ -115,7 +115,6 @@ https://github.com/robcohen/nixpkgs
 
 Files:
 
-- `packages/dynamic-dispatch/`
 - `packages/trace-logging/`
 - `packages/xaiengine/`
 
