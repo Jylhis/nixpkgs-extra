@@ -16,10 +16,6 @@
   libsystemtap,
   xrt,
 }:
-let
-  # Reuse XRT source for internal headers the shim needs but aren't in the installed package
-  xrtSrc = xrt.src;
-in
 # Lockstep with the xrt package: bump both together.
 stdenv.mkDerivation (finalAttrs: {
   pname = "xrt-plugin-amdxdna";
@@ -33,6 +29,10 @@ stdenv.mkDerivation (finalAttrs: {
     hash = "sha256-YUiM9u9vtISttbThTt9fTtBB/w3d5UatGyVK5mAgWNM=";
     fetchSubmodules = true;
   };
+
+  # Builds the shim against the installed XRT (find_package) instead of the
+  # XRT source tree.
+  patches = [ ./use-system-xrt.patch ];
 
   nativeBuildInputs = [
     cmake
@@ -52,91 +52,26 @@ stdenv.mkDerivation (finalAttrs: {
     xrt
   ];
 
-  # Build from source root with our wrapper CMakeLists.txt
-  cmakeDir = "..";
+  strictDeps = true;
 
   cmakeFlags = [
-    "-DCMAKE_INSTALL_PREFIX=${placeholder "out"}"
+    "-DCMAKE_INSTALL_PREFIX=${placeholder "out"}/opt/xilinx/xrt"
     "-DCMAKE_BUILD_TYPE=Release"
-    "-DXRT_VERSION_STRING=${finalAttrs.pluginVersion}"
-    # Point to XRT installation for libraries
-    "-DXRT_INSTALL_DIR=${xrt}/opt/xilinx/xrt"
-    # Point to XRT source for internal headers
-    "-DXRT_SOURCE_DIR=${xrtSrc}/src"
+    # The cmake hook sets absolute install dirs, which ignore the prefix.
+    "-DCMAKE_INSTALL_LIBDIR=lib"
+    # The kernel driver comes from the mainline amdxdna module.
+    "-DSKIP_KMOD=ON"
+    "-DXRT_UPSTREAM=ON"
+    # Internal headers the shim needs but the installed XRT does not ship.
+    "-DXRT_SOURCE_DIR=${xrt.src}/src"
+    # xrt-config.cmake sits under XRT's non-standard prefix.
+    "-DCMAKE_PREFIX_PATH=${xrt}/opt/xilinx/xrt"
   ];
 
-  postPatch = ''
-      # Disable -Werror
-      find . -name "CMakeLists.txt" -exec sed -i 's/-Werror//g' {} \; || true
-
-      # Remove the testing install commands for XRT targets (they reference
-      # IMPORTED targets which cmake refuses to install)
-      sed -i '/install(TARGETS.*XRT_CORE_TARGET/d' src/shim/CMakeLists.txt
-      sed -i '/install(TARGETS.*XRT_COREUTIL_TARGET/d' src/shim/CMakeLists.txt
-      # Remove test install of the xdna target too
-      sed -i '/install(TARGETS.*XDNA_TARGET.*DESTINATION.*XDNA_BIN_DIR/d' src/shim/CMakeLists.txt
-
-      # Create a wrapper CMakeLists.txt that defines IMPORTED targets for XRT
-      # and only builds src/shim/
-      cat > CMakeLists.txt << 'CMAKEOF'
-    cmake_minimum_required(VERSION 3.18)
-    project(xrt-plugin-amdxdna)
-
-    # XRT upstream mode
-    set(XRT_UPSTREAM ON)
-
-    # Create IMPORTED targets for XRT libraries
-    add_library(xrt_core SHARED IMPORTED)
-    set_target_properties(xrt_core PROPERTIES
-      IMPORTED_LOCATION "''${XRT_INSTALL_DIR}/lib/libxrt_core.so"
-      INTERFACE_INCLUDE_DIRECTORIES "''${XRT_INSTALL_DIR}/include"
-    )
-
-    add_library(xrt_coreutil SHARED IMPORTED)
-    set_target_properties(xrt_coreutil PROPERTIES
-      IMPORTED_LOCATION "''${XRT_INSTALL_DIR}/lib/libxrt_coreutil.so"
-      INTERFACE_INCLUDE_DIRECTORIES "''${XRT_INSTALL_DIR}/include"
-    )
-
-    # Create gen directory for version.h
-    file(MAKE_DIRECTORY ''${CMAKE_BINARY_DIR}/gen)
-
-    # Create version.h stub
-    file(WRITE ''${CMAKE_BINARY_DIR}/gen/version.h
-    "#pragma once
-    #define XRT_VERSION \"''${XRT_VERSION_STRING}\"
-    #define XRT_VERSION_MAJOR 2
-    #define XRT_VERSION_MINOR 21
-    #define XRT_VERSION_PATCH 0
-    ")
-
-    # Set XRT_BINARY_DIR for gen includes
-    set(XRT_BINARY_DIR ''${CMAKE_BINARY_DIR})
-
-    # Plugin version
-    set(XRT_PLUGIN_VERSION_STRING ''${XRT_VERSION_STRING})
-    set(XRT_SOVERSION 2)
-
-    # Package installation directories
-    set(XDNA_PKG_LIB_DIR "opt/xilinx/xrt/lib")
-    set(XDNA_COMPONENT "xdna")
-    set(XDNA_BIN_DIR "''${CMAKE_BINARY_DIR}/bin")
-
-    add_subdirectory(src/shim)
-    CMAKEOF
-  '';
-
   postInstall = ''
-    # Ensure plugin library is in XRT's expected location
-    mkdir -p $out/opt/xilinx/xrt/lib
-    if [ -d $out/opt/xilinx/lib ]; then
-      mv $out/opt/xilinx/lib/* $out/opt/xilinx/xrt/lib/ || true
-    fi
-
-    # Create top-level symlinks
     mkdir -p $out/lib
     for lib in $out/opt/xilinx/xrt/lib/*.so*; do
-      ln -sf $lib $out/lib/ 2>/dev/null || true
+      ln -sf $lib $out/lib/
     done
 
     # Create pkg-config file
