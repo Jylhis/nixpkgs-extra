@@ -11,14 +11,14 @@
 }:
 stdenv.mkDerivation (_finalAttrs: {
   pname = "ds4";
-  version = "0-unstable-2026-11-03";
+  version = "0-unstable-2026-12-09";
 
   # Upstream publishes no tags, so the commit is pinned.
   src = fetchFromGitHub {
     owner = "antirez";
     repo = "ds4";
-    rev = "b3f50180ec2c7324892be1f50bc83555ccb8d5e7";
-    hash = "sha256-XccxnYqo33w1mNZNAMFx/rdPhO57lxQ/oKPGSyxzh0E=";
+    rev = "68112aaa8e8edefd8657d7f7a648c8f98666ed12";
+    hash = "sha256-VnUC9VeZAuweqm5tqd2241IzKemySuuYaxsitiq5SZg=";
   };
 
   # clr ships the hipcc wrapper (+ amdclang++) and the HIP runtime headers.
