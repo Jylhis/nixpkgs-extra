@@ -352,7 +352,12 @@ py.buildPythonApplication (finalAttrs: {
 
   passthru = {
     category = "Observability";
-    updateScript = nix-update-script { };
+    updateScript = nix-update-script {
+      extraArgs = [
+        "--url"
+        "mirror://pypi/a/arize_phoenix"
+      ];
+    };
     inherit (phoenixLibs) client otel evals;
   };
 

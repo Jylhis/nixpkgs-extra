@@ -42,7 +42,12 @@ python3Packages.buildPythonPackage (finalAttrs: {
   passthru = {
     category = "Observability";
     library = true;
-    updateScript = nix-update-script { };
+    updateScript = nix-update-script {
+      extraArgs = [
+        "--url"
+        "mirror://pypi/a/arize_phoenix_otel"
+      ];
+    };
   };
 
   meta = {
