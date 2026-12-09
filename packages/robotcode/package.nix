@@ -144,7 +144,11 @@ py.buildPythonPackage {
   passthru = wheels // {
     category = "Developer tools";
     updateScript = nix-update-script {
-      extraArgs = lib.concatMap (w: [
+      extraArgs = [
+        "--url"
+        "mirror://pypi/r/robotcode"
+      ]
+      ++ lib.concatMap (w: [
         "--subpackage"
         w
       ]) (lib.attrNames wheels);
