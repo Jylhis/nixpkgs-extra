@@ -3,5 +3,5 @@
 # nixpkgs builds the RPM and conda backends only.
 { prev, ... }:
 prev.libsolv.overrideAttrs (old: {
-  cmakeFlags = old.cmakeFlags ++ [ (prev.lib.cmakeBool "ENABLE_DEBIAN" true) ];
+  cmakeFlags = (old.cmakeFlags or [ ]) ++ [ (prev.lib.cmakeBool "ENABLE_DEBIAN" true) ];
 })
