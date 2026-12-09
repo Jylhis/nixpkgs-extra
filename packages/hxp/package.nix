@@ -10,13 +10,13 @@
 }:
 haxe-lib.buildHaxeLib (finalAttrs: {
   libname = "hxp";
-  version = "1.3.1";
+  version = "1.3.2";
 
   src = fetchFromGitHub {
     owner = "openfl";
     repo = "hxp";
     tag = finalAttrs.version;
-    hash = "sha256-vrQUNC2q+diYwd1sE5AZan3D6oMdBCCANXgooqbKmio=";
+    hash = "sha256-r+Kqa037+sSjkYMw1RO+6t6ngQGTWna78uLEPZBAlTQ=";
   };
 
   dontBuild = true;
