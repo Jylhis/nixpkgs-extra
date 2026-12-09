@@ -71,19 +71,32 @@ let
     imports = [ "bashkit" ];
   };
 
+  # phoenix.db.types.evaluators imports `jsonpath_ng.jsonpath.Wildcard`,
+  # missing from nixpkgs' 1.8.0 (upstream asks >=1.16). Replacing it in the
+  # scope would rebuild half of python (and run their tests), so jsonschema's
+  # copy stays in the closure and this one comes first on the path.
+  jsonpath-ng = mkWheel {
+    pname = "jsonpath-ng";
+    version = "1.17.0";
+    url = "https://files.pythonhosted.org/packages/4e/07/f775b290a5708098c6555454b3a2525b6836c566866879c073efb52d4af5/jsonpath_ng-1.17.0-py3-none-any.whl";
+    hash = "sha256-WkTB0KAtP4MiglakqH/KsBf4Q78+DAkaW7AFT6iUMds=";
+    deps = [ py.ply ];
+    imports = [ "jsonpath_ng" ];
+  };
+
   graphql-core = mkWheel {
     pname = "graphql-core";
-    version = "3.3.0";
-    url = "https://files.pythonhosted.org/packages/0c/13/03fb01b3581134cc30d7dd3fb8a9c429267574ace881a9e72c2f57896ee9/graphql_core-3.3.0-py3-none-any.whl";
-    hash = "sha256-03+sbvTfw+ql2qWdy0mNfLsRhDnSQJk8aP3cTLG63kQ=";
+    version = "3.3.2";
+    url = "https://files.pythonhosted.org/packages/9b/c0/dec5c3a96d9e47c7aaaa6a062e065e6c738d67d11a9cda15705592f45409/graphql_core-3.3.2-py3-none-any.whl";
+    hash = "sha256-2D9J7hjS24n7V12rb/76iqG/X2Df+KZ4Hbb2NCAEE0g=";
     imports = [ "graphql" ];
   };
 
   strawberry-graphql = mkWheel {
     pname = "strawberry-graphql";
-    version = "0.335.0";
-    url = "https://files.pythonhosted.org/packages/bc/88/f8c81e01f2be2655a65804b1f9ab9b4b38578471462ce03074e37720e91c/strawberry_graphql-0.335.0-py3-none-any.whl";
-    hash = "sha256-2396uryUU2fIG/w5NsWxoHGAIfxvm0EzSLptmKX/hg0=";
+    version = "0.341.2";
+    url = "https://files.pythonhosted.org/packages/d6/a8/46312ba316ff70cda1fb8052572f2b488d117a96fa74c3ab29f58cd570c0/strawberry_graphql-0.341.2-py3-none-any.whl";
+    hash = "sha256-c+nEz14v3dUi0nQUkab7unD5QNlFqwpAFSsvrfJtmok=";
     deps = [
       graphql-core
       py.cross-web
@@ -165,9 +178,9 @@ let
     in
     (mkWheel {
       pname = "fastmcp-slim";
-      version = "4.0.0";
-      url = "https://files.pythonhosted.org/packages/2c/4b/7bc65d74cc93684ec8b10d49a51fa14c5e4aa3a08120c7001a85bd2a159a/fastmcp_slim-4.0.0-py3-none-any.whl";
-      hash = "sha256-dSWa2AM68BH5JvS5nNqc4IC3hT+YMdOPIFajkpCOEcI=";
+      version = "4.2.7";
+      url = "https://files.pythonhosted.org/packages/09/13/8abd4c32f4cc2cda25b0d48414e20ccb70662489857a58afb02e73912317/fastmcp_slim-4.2.7-py3-none-any.whl";
+      hash = "sha256-C5Jo0cMINPGeykVR0BoauEWJ/o0SgjLWwFLc8zqUhzc=";
       deps =
         (with py; [
           platformdirs
@@ -205,35 +218,67 @@ let
     };
   });
 
-  # nixpkgs' pydantic-ai-slim takes fastmcp-slim (3.x, broken with mcp 2) and
-  # anthropic as arguments; both are replaced by Phoenix's.
-  pydantic-ai-slim = py.pydantic-ai-slim.override {
-    inherit fastmcp-slim anthropic;
-  };
+  # Phoenix needs pydantic-ai-slim >= 2.71 (nixpkgs: 2.54), built from the
+  # wheels; pydantic-graph is pinned to the same version. nixpkgs' version
+  # also takes fastmcp-slim (3.x, broken with mcp 2) and anthropic as
+  # arguments; both are replaced by Phoenix's.
+  pydantic-graph = py.pydantic-graph.overridePythonAttrs (old: rec {
+    version = "2.71.0";
+    pyproject = null;
+    format = "wheel";
+    build-system = [ ];
+    sourceRoot = null;
+    src = fetchurl {
+      url = "https://files.pythonhosted.org/packages/20/c2/4d541c4c29c5e79e6947ce6a8816b4bf0c9f14caa661c59be5e4e2e54721/pydantic_graph-${version}-py3-none-any.whl";
+      hash = "sha256-X8Yx/xFbK3xt68DtXk10jzk6nSHP/lL4sMl71bIjFnc=";
+    };
+    meta = old.meta // {
+      changelog = "https://github.com/pydantic/pydantic-ai/releases/tag/v${version}";
+    };
+  });
+
+  pydantic-ai-slim =
+    (py.pydantic-ai-slim.override {
+      inherit fastmcp-slim anthropic pydantic-graph;
+    }).overridePythonAttrs
+      (old: rec {
+        version = "2.71.0";
+        pyproject = null;
+        format = "wheel";
+        build-system = [ ];
+        sourceRoot = null;
+        src = fetchurl {
+          url = "https://files.pythonhosted.org/packages/dd/72/39d146efd165d43f6b7e3d37ac171d86428b52ff96f18f920a92b1b72e78/pydantic_ai_slim-${version}-py3-none-any.whl";
+          hash = "sha256-mtNkr/e7+cl5GdA3xhk96X19Y5IoTMt+hWrIzDeiLYU=";
+        };
+        meta = old.meta // {
+          changelog = "https://github.com/pydantic/pydantic-ai/releases/tag/v${version}";
+        };
+      });
 
   # Sandbox interpreter for the MCP "code mode" (imported lazily).
   pydantic-monty-client = mkWheel {
     pname = "pydantic-monty-client";
-    version = "1.1.0";
-    url = "https://files.pythonhosted.org/packages/96/c0/a1a27e5488256a9b2ab6e093ef295d404c1c618d9b9b0b6aba95e3aacd20/pydantic_monty_client-1.1.0-cp314-cp314-manylinux_2_28_x86_64.whl";
-    hash = "sha256-2E2l3N9V6IuEoHjrsqnCsmXC9ngFB6XZaX3KnrdB0O0=";
+    version = "1.5.0";
+    url = "https://files.pythonhosted.org/packages/77/0a/e6cd1e46649a7026146790c72f136b2e8b552dbe8c3946d80f903e5753ed/pydantic_monty_client-1.5.0-cp314-cp314-manylinux_2_28_x86_64.whl";
+    hash = "sha256-GsDAh/yO5ISAyoLtUPPsdQmDkDXtMA4aDUQaf6fsr1Y=";
     deps = [ py.typing-extensions ];
     binary = true;
   };
 
   pydantic-monty-runtime = mkWheel {
     pname = "pydantic-monty-runtime";
-    version = "1.1.0";
-    url = "https://files.pythonhosted.org/packages/59/60/b2ee672278e291a05fec28f5e50906e2ccfff5899df4cd949693b495175e/pydantic_monty_runtime-1.1.0-py3-none-manylinux_2_28_x86_64.whl";
-    hash = "sha256-fO5DA5JK1EqFjsPv3eQSPK2/AyyyMAai0mDHPWh0jWA=";
+    version = "1.5.0";
+    url = "https://files.pythonhosted.org/packages/26/cf/4bf3b742486e1cd6b019571bfbfaf1ad1ee1a13eeb293d6cfe32fda10e78/pydantic_monty_runtime-1.5.0-py3-none-manylinux_2_28_x86_64.whl";
+    hash = "sha256-vz4L7tyV1AHKrYeW3N07OF46md88mDg12hPh99ygTZ8=";
     binary = true;
   };
 
   pydantic-monty = mkWheel {
     pname = "pydantic-monty";
-    version = "1.1.0";
-    url = "https://files.pythonhosted.org/packages/71/3e/d54b8ad5f196efa2d8fbb664e1913b4a46677868c2402b697606ab9acce0/pydantic_monty-1.1.0-py3-none-any.whl";
-    hash = "sha256-UQN+95CFNbSXlKcElLgfMr09cKV1YAsShalhpO6DgxU=";
+    version = "1.5.0";
+    url = "https://files.pythonhosted.org/packages/42/45/d1367abaf39dc27ff3836fdc1ac7a97b19047aa8948d0567a3165134f039/pydantic_monty-1.5.0-py3-none-any.whl";
+    hash = "sha256-pjn8JiN/OMZpQXUvXnljHxWxOT4PDvEJ+Rg6LIuyC3U=";
     deps = [
       pydantic-monty-client
       pydantic-monty-runtime
@@ -248,7 +293,7 @@ let
 in
 py.buildPythonApplication (finalAttrs: {
   pname = "arize-phoenix";
-  version = "20.26.0";
+  version = "22.2.0";
   format = "wheel";
 
   src = fetchPypi {
@@ -257,93 +302,92 @@ py.buildPythonApplication (finalAttrs: {
     format = "wheel";
     dist = "py3";
     python = "py3";
-    hash = "sha256-9XHWwiwbp27IrQaADMsdO+33oPgkJyl1AT+Xnm4xmkU=";
+    hash = "sha256-waqoUj23IcjE10kgmBtzMm6RHi2gV7VbeXv/FnoNlKE=";
   };
 
-  dependencies =
-    (with py; [
-      aioitertools
-      alembic
-      authlib
-      cachetools
-      certifi
-      aiosqlite
-      email-validator
-      grpc-interceptor
-      grpcio
-      httpx
-      h2
-      jinja2
-      jmespath
-      joserfc
-      jsonpath-ng
-      jsonschema
-      ldap3
-      numpy
-      openinference-instrumentation
-      openinference-instrumentation-openai
-      openinference-semantic-conventions
-      opentelemetry-exporter-otlp
-      opentelemetry-proto
-      opentelemetry-sdk
-      orjson
-      pandas
-      prometheus-client
-      psutil
-      pyarrow
-      pydantic
-      pystache
-      python-dateutil
-      python-multipart
-      pyyaml
-      snowballstemmer
-      sqlalchemy
-      starlette
-      tqdm
-      typing-extensions
-      uvicorn
-      wrapt
-    ])
-    ++ (
-      let
-        extras = pydantic-ai-slim.optional-dependencies;
-      in
-      extras.anthropic ++ extras.bedrock ++ extras.google ++ extras.mcp ++ extras.openai
-    )
-    ++ fastmcp-slim.optional-dependencies.client
-    ++ fastmcp-slim.optional-dependencies.server
-    ++ [
-      anthropic
-      fastmcp-slim
-      pydantic-ai-slim
-      arize-phoenix-sqlean
-      bashkit
-      fastapi
-      graphql-core
-      py.mcp-types
-      pydantic-monty
-      sqlglot
-      strawberry-graphql
-      phoenixLibs.client
-      phoenixLibs.otel
-      phoenixLibs.evals
-    ];
+  dependencies = [
+    jsonpath-ng
+  ]
+  ++ (with py; [
+    aioitertools
+    alembic
+    authlib
+    cachetools
+    certifi
+    aiosqlite
+    email-validator
+    grpc-interceptor
+    grpcio
+    httpx
+    h2
+    jinja2
+    jmespath
+    joserfc
+    jsonschema
+    ldap3
+    numpy
+    openinference-instrumentation
+    openinference-instrumentation-openai
+    openinference-semantic-conventions
+    opentelemetry-exporter-otlp
+    opentelemetry-proto
+    opentelemetry-sdk
+    orjson
+    pandas
+    prometheus-client
+    psutil
+    pyarrow
+    pydantic
+    pystache
+    python-dateutil
+    python-multipart
+    pyyaml
+    snowballstemmer
+    sqlalchemy
+    starlette
+    tqdm
+    typing-extensions
+    uvicorn
+    wrapt
+  ])
+  ++ (
+    let
+      extras = pydantic-ai-slim.optional-dependencies;
+    in
+    extras.anthropic ++ extras.bedrock ++ extras.google ++ extras.mcp ++ extras.openai
+  )
+  ++ fastmcp-slim.optional-dependencies.client
+  ++ fastmcp-slim.optional-dependencies.server
+  ++ [
+    anthropic
+    fastmcp-slim
+    pydantic-ai-slim
+    arize-phoenix-sqlean
+    bashkit
+    fastapi
+    graphql-core
+    py.mcp-types
+    pydantic-monty
+    sqlglot
+    strawberry-graphql
+    phoenixLibs.client
+    phoenixLibs.otel
+    phoenixLibs.evals
+  ];
 
   # Upstream pins versions newer than the locked nixpkgs.
   dontCheckRuntimeDeps = true;
   doCheck = false;
+  catchConflicts = false;
 
   # phoenix.config creates its working directory at import time.
   env.PHOENIX_WORKING_DIR = "/build/phoenix";
 
-  # Upstream binds the OTLP/gRPC collector to "[::]" with no setting. Read
-  # PHOENIX_GRPC_HOST instead (default unchanged); IPv6 literals need brackets.
+  # nixpkgs' opentelemetry-semantic-conventions (0.64b0) has no Schemas.V1_44_0;
+  # the enum member is only this URL.
   postInstall = ''
-    substituteInPlace "$out/${py.python.sitePackages}/phoenix/server/grpc_server.py" \
-      --replace-fail 'add_secure_port(f"[::]:{self._port}"' \
-        'add_secure_port(f"{__import__('"'"'os'"'"').environ.get('"'"'PHOENIX_GRPC_HOST'"'"', '"'"'[::]'"'"')}:{self._port}"' \
-      --replace-fail 'add_insecure_port(f"[::]:{self._port}")' \
-        'add_insecure_port(f"{__import__('"'"'os'"'"').environ.get('"'"'PHOENIX_GRPC_HOST'"'"', '"'"'[::]'"'"')}:{self._port}")'
+    substituteInPlace "$out/${py.python.sitePackages}/phoenix/server/telemetry.py" \
+      --replace-fail 'Schemas.V1_44_0.value' '"https://opentelemetry.io/schemas/1.44.0"'
   '';
 
   pythonImportsCheck = [
