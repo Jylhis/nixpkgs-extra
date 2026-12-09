@@ -16,14 +16,13 @@
   protobuf,
   elfutils,
   libdrm,
-  systemd,
+  systemdLibs,
   curl,
   openssl,
   libuuid,
   libxcrypt,
   ncurses,
   libsystemtap,
-  wget,
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "xrt";
@@ -53,7 +52,6 @@ stdenv.mkDerivation (finalAttrs: {
     pkg-config
     git
     finalAttrs.pythonWithPackages
-    wget
   ];
 
   buildInputs = [
@@ -65,7 +63,7 @@ stdenv.mkDerivation (finalAttrs: {
     protobuf
     elfutils
     libdrm
-    systemd
+    systemdLibs
     curl
     openssl
     libuuid
@@ -74,13 +72,14 @@ stdenv.mkDerivation (finalAttrs: {
     libsystemtap
   ];
 
+  strictDeps = true;
+
   cmakeDir = "../src";
 
   cmakeFlags = [
     "-DCMAKE_INSTALL_PREFIX=${placeholder "out"}/opt/xilinx/xrt"
     "-DXRT_INSTALL_PREFIX=${placeholder "out"}/opt/xilinx/xrt"
     "-DCMAKE_BUILD_TYPE=Release"
-    "-DDISABLE_WERROR=ON"
     # Disable kernel module building (we use mainline amdxdna)
     "-DXRT_DKMS_DRIVER_SRC_BASE_DIR="
     # abseil-cpp >= 20260817 sets ABSL_OPTION_USE_STD_ORDERING=1, which needs
@@ -103,55 +102,36 @@ stdenv.mkDerivation (finalAttrs: {
   ];
 
   postPatch = ''
-        # Fix Python3 detection — /usr/bin/python3 doesn't exist in the Nix sandbox
-        substituteInPlace src/python/pybind11/CMakeLists.txt \
-          --replace-quiet '/usr/bin/python3' "${finalAttrs.pythonWithPackages}/bin/python3" || true
+    substituteInPlace src/python/pybind11/CMakeLists.txt \
+      --replace-fail '/usr/bin/python3' "${finalAttrs.pythonWithPackages}/bin/python3"
 
-        # Remove kernel module references
-        substituteInPlace src/CMakeLists.txt \
-          --replace-quiet 'add_subdirectory(runtime_src/core/pcie/driver)' '#add_subdirectory(runtime_src/core/pcie/driver)' || true
+    # Absolute install destinations would write outside $out.
+    substituteInPlace \
+      src/CMake/version.cmake \
+      src/CMake/dkms.cmake \
+      src/CMake/dkms-aws.cmake \
+      --replace-fail '/usr/src/xrt-' "\''${CMAKE_INSTALL_PREFIX}/share/xrt-dkms-src/xrt-"
+    substituteInPlace \
+      src/runtime_src/core/tools/xbflash2/CMakeLists.txt \
+      src/runtime_src/core/pcie/tools/xbflash.qspi/CMakeLists.txt \
+      --replace-fail '"/usr/local/bin"' "\"\''${CMAKE_INSTALL_PREFIX}/bin\""
+    substituteInPlace src/CMake/icd.cmake \
+      --replace-fail '/etc/OpenCL/vendors' "\''${CMAKE_INSTALL_PREFIX}/etc/OpenCL/vendors"
 
-        # Fix hardcoded /usr/src DKMS install path
-        for f in src/CMake/version.cmake src/CMake/dkms.cmake src/CMake/dkms-edge.cmake; do
-          if [ -f "$f" ]; then
-            sed -i 's|/usr/src/xrt-|''${CMAKE_INSTALL_PREFIX}/share/xrt-dkms-src/xrt-|g' "$f"
-          fi
-        done
-        if [ -f src/CMake/dkms-aws.cmake ]; then
-          sed -i 's|/usr/src/xrt-aws-|''${CMAKE_INSTALL_PREFIX}/share/xrt-dkms-src/xrt-aws-|g' src/CMake/dkms-aws.cmake
-        fi
+    # nativeLnx.cmake reads the distribution from /etc/os-release, which the
+    # sandbox lacks.
+    mkdir -p $TMPDIR/etc
+    printf 'ID=nixos\nVERSION_ID="25.11"\n' > $TMPDIR/etc/os-release
+    substituteInPlace src/CMake/nativeLnx.cmake \
+      --replace-fail '/etc/os-release' "$TMPDIR/etc/os-release"
 
-        # Fix hardcoded /usr/local/bin install paths for xbflash tools
-        for f in src/runtime_src/core/tools/xbflash2/CMakeLists.txt src/runtime_src/core/pcie/tools/xbflash.qspi/CMakeLists.txt; do
-          if [ -f "$f" ]; then
-            sed -i 's|"/usr/local/bin"|"''${CMAKE_INSTALL_PREFIX}/bin"|g' "$f"
-          fi
-        done
+    substituteInPlace src/runtime_src/core/common/aiebu/cmake/linux.cmake \
+      --replace-fail ' -Werror' ""
 
-        # Fix /etc/OpenCL/vendors path for OpenCL ICD registration
-        if [ -f src/CMake/icd.cmake ]; then
-          sed -i 's|/etc/OpenCL/vendors|''${CMAKE_INSTALL_PREFIX}/etc/OpenCL/vendors|g' src/CMake/icd.cmake
-        fi
-
-        # Fix hardcoded /opt/xilinx/xrt in config_reader
-        substituteInPlace src/runtime_src/core/common/config_reader.cpp \
-          --replace-quiet '/opt/xilinx/xrt' '${placeholder "out"}/opt/xilinx/xrt' || true
-
-        # Fake /etc/os-release for the build
-        mkdir -p $TMPDIR/etc
-        echo 'ID=nixos' > $TMPDIR/etc/os-release
-        echo 'VERSION_ID="25.11"' >> $TMPDIR/etc/os-release
-
-        # Patch CMake scripts that try to read /etc/os-release
-        find . -name "*.cmake" -o -name "CMakeLists.txt" | xargs sed -i \
-          -e 's|/etc/os-release|'$TMPDIR'/etc/os-release|g' || true
-
-        # Disable -Werror globally
-        find . -name "CMakeLists.txt" -exec sed -i 's/-Werror//g' {} \; || true
-
-        # Create stub markdown_graphviz_svg.py to avoid network download
-        cat > src/runtime_src/core/common/aiebu/specification/markdown_graphviz_svg.py << 'PYEOF'
-    # Stub — the real module is https://github.com/Tanami/markdown-graphviz-svg
+    # The spec-tool-deps target downloads markdown_graphviz_svg.py at install
+    # time: provide a stub and turn the download into a no-op.
+    cat > src/runtime_src/core/common/aiebu/specification/markdown_graphviz_svg.py << 'EOF'
+    # Stub for https://github.com/Tanami/markdown-graphviz-svg
     from markdown.extensions import Extension
 
     class GraphvizBlocksExtension(Extension):
@@ -162,26 +142,20 @@ stdenv.mkDerivation (finalAttrs: {
 
     def makeExtension(**kwargs):
         return GraphvizBlocksExtension(**kwargs)
-    PYEOF
+    EOF
+    substituteInPlace \
+      src/runtime_src/core/common/aiebu/specification/CMakeLists.txt \
+      src/runtime_src/core/common/aiebu/src/python/CMakeLists.txt \
+      --replace-fail 'COMMAND wget' 'COMMAND true # wget'
 
-        # Replace wget commands in CMakeLists with no-ops
-        find . -name "CMakeLists.txt" -exec grep -l "wget" {} \; | while read f; do
-          sed -i 's|COMMAND wget|COMMAND true # wget|g' "$f"
-          sed -i 's|COMMAND powershell wget|COMMAND true # powershell wget|g' "$f"
-        done
-
-        # Disable spec generation targets that cause issues at install time
-        specCmake="src/runtime_src/core/common/aiebu/specification/aie2ps/CMakeLists.txt"
-        if [ -f "$specCmake" ]; then
-          cat > "$specCmake" << 'STUBCMAKE'
-    # Disabled for Nix build — spec generation causes issues
+    # spec_tool.py regenerates the checked-in isa.h with the stubbed markdown
+    # module and breaks the aiebu build, so skip the generation targets.
+    cat > src/runtime_src/core/common/aiebu/specification/aie2ps/CMakeLists.txt << 'EOF'
     message(STATUS "Skipping aie2ps spec generation (Nix build)")
-    STUBCMAKE
-        fi
+    EOF
 
-        # Fix shebangs for Python scripts
-        patchShebangs --build src/runtime_src/core/common/aiebu/specification/
-        patchShebangs --build src/runtime_src/core/common/aiebu/src/python/ || true
+    patchShebangs --build src/runtime_src/core/common/aiebu/specification/
+    patchShebangs --build src/runtime_src/core/common/aiebu/src/python/
   '';
 
   postInstall = ''
@@ -198,7 +172,7 @@ stdenv.mkDerivation (finalAttrs: {
 
     # Only bin/lib/include/... may sit directly under $out
     mkdir -p $out/share/xrt
-    cp $out/opt/xilinx/xrt/setup.sh $out/share/xrt/ || true
+    cp $out/opt/xilinx/xrt/setup.sh $out/share/xrt/
 
     # Create pkg-config file
     mkdir -p $out/lib/pkgconfig
