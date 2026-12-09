@@ -36,6 +36,11 @@ let
 
         buildInputs = (old.buildInputs or [ ]) ++ [ final.openssl ];
 
+        # Darwin bundles the static library with libtool from cctools. Drop once nixpkgs#578503 lands.
+        nativeBuildInputs =
+          (old.nativeBuildInputs or [ ])
+          ++ lib.optional final.stdenv.hostPlatform.isDarwin final.cctools.libtool;
+
         # The default jieba dictionary directory is a path inside the build
         # tree, which does not exist at run time. The install step already
         # ships the dictionary to $out/share/cppjieba/dict.
