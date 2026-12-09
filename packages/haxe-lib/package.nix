@@ -48,19 +48,11 @@ let
       ]
       // {
         pname = libname;
-        inherit version;
 
         buildInputs = (attrs.buildInputs or [ ]) ++ [
           haxe
           neko
         ]; # for setup-hook.sh to work
-        src =
-          attrs.src or (fetchzip rec {
-            name = "${libname}-${version}";
-            url = "http://lib.haxe.org/files/3.0/${withCommas name}.zip";
-            inherit (attrs) sha256;
-            stripRoot = false;
-          });
 
         installPhase =
           attrs.installPhase or (
@@ -95,6 +87,15 @@ let
           description = throw "please write meta.description";
         }
         // attrs.meta;
+      }
+      # Set only when absent: nix-update edits the file holding `src`'s position.
+      // lib.optionalAttrs (!attrs ? src) {
+        src = fetchzip rec {
+          name = "${libname}-${version}";
+          url = "http://lib.haxe.org/files/3.0/${withCommas name}.zip";
+          inherit (attrs) sha256;
+          stripRoot = false;
+        };
       }
     );
 
