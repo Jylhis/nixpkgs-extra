@@ -45,11 +45,11 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "mlir-aie";
-  version = "1.4.5";
+  version = "1.5.0";
 
   src = fetchurl {
     url = "https://github.com/Xilinx/mlir-aie/releases/download/v${finalAttrs.version}/mlir_aie-${finalAttrs.version}-cp312-cp312-manylinux_2_35_x86_64.whl";
-    hash = "sha256-25WILqxxo5kNUbrhX6EeB+uL+FSO00OOwwl19MGiOSs=";
+    hash = "sha256-kMRj2wSvcOYls2iuPEWy2VlLaZAvtZTbjuTw55N9/Ao=";
   };
 
   nativeBuildInputs = [
@@ -110,7 +110,13 @@ stdenv.mkDerivation (finalAttrs: {
 
   passthru = {
     category = "AMD NPU";
-    updateScript = nix-update-script { };
+    # Upstream also publishes rolling wheel tags (latest-wheels-*).
+    updateScript = nix-update-script {
+      extraArgs = [
+        "--version-regex"
+        "^v(\\d+\\.\\d+\\.\\d+)$"
+      ];
+    };
   };
 
   # Only the txn2mlir.py wrapper gets the Python dependencies;
