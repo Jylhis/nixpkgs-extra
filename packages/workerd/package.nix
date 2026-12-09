@@ -12,9 +12,9 @@
   fetchurl,
   autoPatchelfHook,
   nix-update-script,
+  versionCheckHook,
 }:
 let
-  version = "1.20261012.1"; # = nixpkgs wrangler 4.151.1's pinned workerd
   plat =
     {
       x86_64-linux = {
@@ -33,17 +33,23 @@ let
     .${stdenv.hostPlatform.system}
       or (throw "workerd: unsupported system ${stdenv.hostPlatform.system}");
 in
-stdenv.mkDerivation {
+stdenv.mkDerivation (finalAttrs: {
   pname = "workerd";
-  inherit version;
+  version = "1.20261012.1"; # = nixpkgs wrangler 4.151.1's pinned workerd
 
   src = fetchurl {
-    url = "https://registry.npmjs.org/@cloudflare/${plat.pkg}/-/${plat.pkg}-${version}.tgz";
+    url = "https://registry.npmjs.org/@cloudflare/${plat.pkg}/-/${plat.pkg}-${finalAttrs.version}.tgz";
     inherit (plat) hash;
   };
 
+  __structuredAttrs = true;
+  strictDeps = true;
+
   nativeBuildInputs = lib.optionals stdenv.hostPlatform.isLinux [ autoPatchelfHook ];
   buildInputs = lib.optionals stdenv.hostPlatform.isLinux [ stdenv.cc.cc.lib ];
+
+  dontConfigure = true;
+  dontBuild = true;
 
   # ~100 MB release binary; stripping is slow and upstream already ships lean.
   dontStrip = true;
@@ -54,16 +60,16 @@ stdenv.mkDerivation {
     runHook postInstall
   '';
 
+  doInstallCheck = true;
+  nativeInstallCheckInputs = [ versionCheckHook ];
   # `workerd --version` prints the release date, e.g. "workerd 2026-10-12"
   # for npm version 1.20261012.1; check against the date derived from it.
-  doInstallCheck = true;
-  installCheckPhase =
+  preVersionCheck =
     let
-      d = builtins.elemAt (lib.splitVersion version) 1;
-      date = "${lib.substring 0 4 d}-${lib.substring 4 2 d}-${lib.substring 6 2 d}";
+      d = builtins.elemAt (lib.splitVersion finalAttrs.version) 1;
     in
     ''
-      $out/bin/workerd --version | grep -F "workerd ${date}"
+      version=${lib.substring 0 4 d}-${lib.substring 4 2 d}-${lib.substring 6 2 d}
     '';
 
   passthru = {
@@ -76,7 +82,8 @@ stdenv.mkDerivation {
   meta = {
     description = "Cloudflare Workers JavaScript/Wasm runtime";
     homepage = "https://github.com/cloudflare/workerd";
-    changelog = "https://github.com/cloudflare/workerd/releases";
+    changelog = "https://github.com/cloudflare/workerd/releases/tag/v${finalAttrs.version}";
+    downloadPage = "https://www.npmjs.com/package/workerd";
     license = lib.licenses.asl20;
     sourceProvenance = [ lib.sourceTypes.binaryNativeCode ];
     maintainers = with lib.maintainers; [ jylhis ];
@@ -87,4 +94,4 @@ stdenv.mkDerivation {
       "aarch64-darwin"
     ];
   };
-}
+})
