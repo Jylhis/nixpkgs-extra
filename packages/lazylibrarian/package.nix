@@ -90,13 +90,13 @@ let
 in
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "lazylibrarian";
-  version = "0-unstable-2026-11-14";
+  version = "0-unstable-2026-12-07";
 
   src = fetchFromGitLab {
     owner = "LazyLibrarian";
     repo = "LazyLibrarian";
-    rev = "7ce02b7e063dcebc656eea1eb7a225750b700d6d";
-    hash = "sha256-Plos+rncwaEawMH0/oubNjk1BN9Z2HIxOBTXs5nMRXA=";
+    rev = "6329e8c38f8974b43b96e99e85b68de186e7c053";
+    hash = "sha256-G7boXGkohH54NU62ehI3Ac1FgF141bbVHJ+CCDvXdM8=";
   };
 
   nativeBuildInputs = [ makeWrapper ];
@@ -113,10 +113,13 @@ stdenvNoCC.mkDerivation (finalAttrs: {
   checkPhase = ''
     runHook preCheck
     # Both need network: test_icrawler crawls live image search engines (and
-    # hangs without it), the deselected test looks an author up unmocked.
+    # hangs without it), the deselected importer test looks an author up
+    # unmocked. The zlibrary test is stale upstream: directparser now calls
+    # zlib.discoverDomains(), which the test's FakeZlib lacks.
     HOME=$(mktemp -d) ${testEnv.interpreter} -m pytest -p no:cacheprovider unittests \
       --ignore=unittests/test_icrawler.py \
-      --deselect=unittests/test_importer.py::ImporterTest::test_add_author_name_to_db_UnknownPerson
+      --deselect=unittests/test_importer.py::ImporterTest::test_add_author_name_to_db_UnknownPerson \
+      --deselect=unittests/test_zlibrary_test_reason.py::ZlibraryTestReasonTest::test_working_search_still_counts_results
     runHook postCheck
   '';
 
