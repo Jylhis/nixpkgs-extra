@@ -7,7 +7,9 @@
 # unbundler, which would pip install under the store path. The wrapper
 # defaults --datadir to the XDG data dir; a later --datadir overrides it.
 #
-# Upstream has no tags; the version is the one in pyproject.toml.
+# Upstream has no tags; the version is the one in pyproject.toml plus the
+# commit date. calibre (ebook-convert, calibredb) and ffmpeg are optional
+# runtime tools on the wrapper's PATH.
 {
   lib,
   stdenvNoCC,
@@ -16,6 +18,10 @@
   python3,
   makeWrapper,
   nix-update-script,
+  calibre,
+  ffmpeg-headless,
+  calibreSupport ? true,
+  ffmpegSupport ? true,
 }:
 
 let
@@ -77,20 +83,12 @@ let
 
   pythonEnv = python3.withPackages dependencies;
 
-  # Upstream's unit tests run from the source tree (pytest's pythonpath = ".").
-  testEnv = python3.withPackages (
-    ps:
-    dependencies ps
-    ++ (with ps; [
-      mock
-      pytest
-      pytest-order
-    ])
-  );
+  runtimePath =
+    lib.optionals calibreSupport [ calibre ] ++ lib.optionals ffmpegSupport [ ffmpeg-headless ];
 in
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "lazylibrarian";
-  version = "0-unstable-2026-12-07";
+  version = "2026.09.19-unstable-2026-12-07";
 
   src = fetchFromGitLab {
     owner = "LazyLibrarian";
@@ -109,19 +107,38 @@ stdenvNoCC.mkDerivation (finalAttrs: {
 
   dontBuild = true;
 
+  strictDeps = true;
+  __structuredAttrs = true;
+
+  nativeCheckInputs = [
+    py.pytestCheckHook
+  ]
+  ++ dependencies py
+  ++ (with py; [
+    mock
+    pytest-order
+  ]);
+
   doCheck = true;
-  checkPhase = ''
-    runHook preCheck
-    # Both need network: test_icrawler crawls live image search engines (and
-    # hangs without it), the deselected importer test looks an author up
-    # unmocked. The zlibrary test is stale upstream: directparser now calls
-    # zlib.discoverDomains(), which the test's FakeZlib lacks.
-    HOME=$(mktemp -d) ${testEnv.interpreter} -m pytest -p no:cacheprovider unittests \
-      --ignore=unittests/test_icrawler.py \
-      --deselect=unittests/test_importer.py::ImporterTest::test_add_author_name_to_db_UnknownPerson \
-      --deselect=unittests/test_zlibrary_test_reason.py::ZlibraryTestReasonTest::test_working_search_still_counts_results
-    runHook postCheck
+
+  preCheck = ''
+    export HOME=$(mktemp -d)
   '';
+
+  enabledTestPaths = [ "unittests" ];
+
+  disabledTestPaths = [
+    # Crawls live image search engines and hangs without network.
+    "unittests/test_icrawler.py"
+  ];
+
+  disabledTests = [
+    # Looks an author up unmocked, so it needs network.
+    "test_add_author_name_to_db_UnknownPerson"
+    # Stale upstream: directparser now calls zlib.discoverDomains(), which the
+    # test's FakeZlib lacks.
+    "test_working_search_still_counts_results"
+  ];
 
   installPhase = ''
     runHook preInstall
@@ -132,17 +149,15 @@ stdenvNoCC.mkDerivation (finalAttrs: {
 
     makeWrapper ${pythonEnv.interpreter} $out/bin/lazylibrarian \
       --add-flags "$out/share/lazylibrarian/LazyLibrarian.py" \
-      --add-flags '--datadir="''${XDG_DATA_HOME:-$HOME/.local/share}/lazylibrarian"'
+      --add-flags '--datadir="''${XDG_DATA_HOME:-$HOME/.local/share}/lazylibrarian"' \
+      ${lib.optionalString (runtimePath != [ ]) "--prefix PATH : ${lib.makeBinPath runtimePath}"}
 
     runHook postInstall
   '';
 
   doInstallCheck = true;
-  installCheckPhase = ''
-    runHook preInstallCheck
-    export HOME=$(mktemp -d)
-    $out/bin/lazylibrarian --help > /dev/null
-    runHook postInstallCheck
+  postInstallCheck = ''
+    HOME=$(mktemp -d) $out/bin/lazylibrarian --help > /dev/null
   '';
 
   passthru = {
