@@ -109,7 +109,7 @@ let
 in
 py.buildPythonApplication (finalAttrs: {
   pname = "openviking-server";
-  version = "0.5.5";
+  version = "0.5.8";
   format = "wheel";
 
   # fetchPypi so nix-update can repin the hash from just the version. The PyPI
@@ -122,7 +122,7 @@ py.buildPythonApplication (finalAttrs: {
     python = "cp310";
     abi = "abi3";
     platform = "manylinux_2_31_x86_64";
-    hash = "sha256-fQ1q2BGaR5CSIMcj9XaSX1eKfsRD8PC+pTIZpUBMLNQ=";
+    hash = "sha256-wNHIRnhBayDo7mlVU3HAu5h/8ZP8dMi/Pqnn1FSDODA=";
   };
 
   nativeBuildInputs = [ autoPatchelfHook ];
@@ -141,6 +141,7 @@ py.buildPythonApplication (finalAttrs: {
     tree-sitter-language-pack
   ]
   ++ (with py; [
+    async-timeout
     lark-oapi
     pydantic
     typing-extensions
