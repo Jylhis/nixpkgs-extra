@@ -7,7 +7,10 @@
   cmake,
   pkg-config,
   ctestCheckHook,
+  versionCheckHook,
+  testers,
   gtest,
+  gz-tools,
   gz-cmake,
   gz-math,
   gz-utils,
@@ -58,6 +61,7 @@ stdenv.mkDerivation (finalAttrs: {
   # double up with the absolute dirs the cmake hook passes; single output, so
   # relative dirs install to the same place.
   cmakeFlags = [
+    (lib.cmakeBool "BUILD_TESTING" finalAttrs.doCheck)
     (lib.cmakeFeature "CMAKE_INSTALL_BINDIR" "bin")
     (lib.cmakeFeature "CMAKE_INSTALL_LIBDIR" "lib")
     (lib.cmakeFeature "CMAKE_INSTALL_LIBEXECDIR" "libexec")
@@ -76,10 +80,26 @@ stdenv.mkDerivation (finalAttrs: {
     export PYTHONPATH=${gz-math}/lib/python''${PYTHONPATH:+:$PYTHONPATH}
   '';
 
+  doInstallCheck = true;
+  nativeInstallCheckInputs = [ versionCheckHook ];
+  versionCheckProgram = "${placeholder "out"}/libexec/gz/sdformat/gz-sdformat-sdf";
+
   passthru = {
     category = "Robotics";
     library = true;
     updateScript = nix-update-script { extraArgs = [ "--version-regex=sdformat16_([0-9.]+)$" ]; };
+    tests.gz-plugin = testers.runCommand {
+      name = "sdformat-gz-plugin";
+      nativeBuildInputs = [
+        gz-tools
+        finalAttrs.finalPackage
+      ];
+      script = ''
+        gz sdf --version
+        gz help | grep -F "sdf"
+        touch $out
+      '';
+    };
   };
 
   meta = {
