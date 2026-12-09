@@ -90,33 +90,20 @@ stdenv.mkDerivation (finalAttrs: {
     cp ${./audio-codecs.cmake} src/cmake/FlmAudioCodecs.cmake
   '';
 
-  dontUseCmakeConfigure = true;
+  cmakeDir = "../src";
 
-  configurePhase = ''
-    runHook preConfigure
-    cmake -S src -B src/build \
-      -GNinja \
-      -DCMAKE_BUILD_TYPE=Release \
-      -DFLM_VERSION="${finalAttrs.version}" \
-      -DNPU_VERSION="32.0.203.304" \
-      "-DXRT_INCLUDE_DIR=${xrt}/opt/xilinx/xrt/include" \
-      "-DXRT_LIB_DIR=${xrt}/opt/xilinx/xrt/lib" \
-      -DCMAKE_EXE_LINKER_FLAGS=-lonig \
-      -DCMAKE_INSTALL_PREFIX=$out \
-      -DCMAKE_XCLBIN_PREFIX=$out/share/flm
-    runHook postConfigure
-  '';
+  cmakeFlags = [
+    (lib.cmakeFeature "FLM_VERSION" finalAttrs.version)
+    (lib.cmakeFeature "NPU_VERSION" "32.0.203.304")
+    (lib.cmakeFeature "XRT_INCLUDE_DIR" "${xrt}/opt/xilinx/xrt/include")
+    (lib.cmakeFeature "XRT_LIB_DIR" "${xrt}/opt/xilinx/xrt/lib")
+    (lib.cmakeFeature "CMAKE_EXE_LINKER_FLAGS" "-lonig")
+    # Not defaulted by CMake: the binary looks the xclbins up here at run time.
+    (lib.cmakeFeature "CMAKE_XCLBIN_PREFIX" "${placeholder "out"}/share/flm")
+  ];
 
-  buildPhase = ''
-    runHook preBuild
-    ninja -C src/build
-    runHook postBuild
-  '';
-
-  installPhase = ''
-    runHook preInstall
-    ninja -C src/build install
-    runHook postInstall
+  postInstall = ''
+    rm -rf $out/lib/cmake $out/include
   '';
 
   passthru = {
@@ -129,8 +116,13 @@ stdenv.mkDerivation (finalAttrs: {
     description = "NPU-optimized LLM runtime for AMD Ryzen AI";
     homepage = "https://github.com/FastFlowLM/FastFlowLM";
     changelog = "https://github.com/FastFlowLM/FastFlowLM/releases/tag/v${finalAttrs.version}";
-    license = lib.licenses.asl20;
-    sourceProvenance = [ lib.sourceTypes.fromSource ];
+    # Code is MIT (LICENSE_RUNTIME.txt). The xclbin kernels are only
+    # redistributable unmodified (LICENSE_BINARY.txt, unfreeRedistributable).
+    license = lib.licenses.mit;
+    sourceProvenance = [
+      lib.sourceTypes.fromSource
+      lib.sourceTypes.binaryNativeCode
+    ];
     maintainers = with lib.maintainers; [ jylhis ];
     platforms = [ "x86_64-linux" ];
     # Builds xrt (slow): CI evaluates it but does not build it.
