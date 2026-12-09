@@ -13,12 +13,12 @@
 }:
 
 let
-  version = "1.40.0";
+  version = "1.51.0";
 
   src = fetchgit {
     url = "https://github.com/OpenHands/OpenHands.git";
     tag = "v${version}";
-    hash = "sha256-2wBUVpgw3Nv/1oVy/OQr5rA0Eo+zzgYjnsKHB23aIsM=";
+    hash = "sha256-vP4CVz8B9eX857DIf+yfcAzQqG+UndWQNiLoQLikS0A=";
   };
 
   # nixpkgs moved mcp to 2.x and marks fastmcp-slim (hence fastmcp, which
@@ -232,7 +232,7 @@ buildNpmPackage {
 
   # Hash of the npm dependency closure from the fixed-up package-lock.json;
   # refresh with `lib.fakeHash` if the pin or lockfile changes.
-  npmDepsHash = "sha256-JA50BWVitsk6burNjyBT85wq5T2FRlwD1pef/F7z3iQ=";
+  npmDepsHash = "sha256-uTSGsLoSFJFhF82MoX8HtrqpUXn32UokpfiU0OJf5RQ=";
 
   nativeBuildInputs = [ makeWrapper ];
 
