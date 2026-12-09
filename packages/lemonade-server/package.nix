@@ -38,13 +38,13 @@
   withDesktopApp ? true,
 }:
 let
-  version = "2026.46.2";
+  version = "2026.50.10";
 
   src = fetchFromGitHub {
     owner = "lemonade-sdk";
     repo = "lemonade";
     tag = "v${version}";
-    hash = "sha256-YabSrYGjRMIVoq0sI/LQFy/hwXrMpMaHgkc+3Jtly+A=";
+    hash = "sha256-FQ8tUIwNZgSli62EIuy/zCYmbz3TocDjgv2jncv6b6E=";
   };
 
   web-app = callPackage ./web-app.nix { inherit src version; };
@@ -161,7 +161,16 @@ stdenv.mkDerivation {
   passthru = {
     inherit web-app tauri-frontend tauri-app;
     category = "AMD NPU";
-    updateScript = nix-update-script { };
+    updateScript = nix-update-script {
+      extraArgs = [
+        "--subpackage"
+        "web-app"
+        "--subpackage"
+        "tauri-frontend"
+        "--subpackage"
+        "tauri-app"
+      ];
+    };
   };
 
   meta = {

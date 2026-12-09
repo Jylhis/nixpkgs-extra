@@ -22,7 +22,7 @@ rustPlatform.buildRustPackage {
 
   sourceRoot = "${src.name}/src/app/src-tauri";
 
-  cargoHash = "sha256-xX2Wkk0QqCQ//YoxeQBLTWfGEfyIR8JJKArYLzaAc0g=";
+  cargoHash = "sha256-O/r/nJhKY+M9RaffbQ9LTxqoZqioRiu7uV27htBTxf4=";
 
   # generate_context!() embeds frontendDist (../dist/renderer relative to
   # src-tauri/) at compile time, so the bundle must land there before cargo
