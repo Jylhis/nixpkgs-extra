@@ -12,12 +12,14 @@ let
 
   # Built for other packages here, never exported: they would shadow nixpkgs
   # attributes or are helpers (haxe-lib; haxe-hxcpp, also used by
-  # overrides/haxePackages.nix). Static, because the overlay must know the
+  # overrides/haxePackages.nix; openhands-python, the Python env of
+  # openhands). Static, because the overlay must know the
   # attribute names without evaluating any package.
   internal = [
     "libwebsockets_4_5"
     "haxe-lib"
     "haxe-hxcpp"
+    "openhands-python"
   ];
 
   names = lib.attrNames (
