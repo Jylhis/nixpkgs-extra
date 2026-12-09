@@ -23,22 +23,25 @@
 }:
 
 let
-  version = "4.80.0";
+  version = "4.95.0";
 
   src = fetchFromGitHub {
     owner = "langfuse";
     repo = "langfuse";
     tag = "v${version}";
-    hash = "sha256-+VJYTwzBtNaF/weRW5eUboNGAXoC7p1oHbojsK8Iq2k=";
+    hash = "sha256-blpug9KM79Vou6DbqCFAczFUOQKot+fO+xCVo7qBGus=";
   };
 
   pnpm = pnpm_12;
   nodejs = nodejs_24;
 
   # pnpm 12.9 (nixpkgs) cannot parse the `lockfile:` map that upstream's
-  # pnpm 12.16 workspace file uses; it only tunes lockfile reuse.
+  # pnpm 12.16 workspace file uses; it only tunes lockfile reuse. It also
+  # rejects the `<pkg>:peer` override selectors. They are dropped from the
+  # workspace file and the lockfile alike so the frozen install still matches.
   dropLockfileSetting = ''
     sed -i '/^lockfile:$/,/^[^ #]/{/^lockfile:$/d;/^  /d}' pnpm-workspace.yaml
+    sed -i '/:peer/d' pnpm-workspace.yaml pnpm-lock.yaml
   '';
 
   prismaEngine = "${lib.getLib prisma-engines_6}/lib/libquery_engine.node";
@@ -60,7 +63,7 @@ let
     inherit version src;
     sourceRoot = "${src.name}/packages/native";
 
-    cargoHash = "sha256-uiPHcwsixc5yBmKY9Ry1MSNVlJap7tJt1Xkd49/4/ss=";
+    cargoHash = "sha256-K6fAjWRWlK1763YrPXEvmlvUiqIJyAR9zbc4zGNZYAA=";
 
     # As upstream's rust:test script.
     checkFeatures = [ "napi/dyn-symbols" ];
@@ -120,7 +123,7 @@ stdenv.mkDerivation (finalAttrs: {
     inherit pnpm;
     postPatch = dropLockfileSetting;
     fetcherVersion = 4;
-    hash = "sha256-iWxOs4i4AYKlzzM+nG92MKy1j1IgbjhZymdU4moHEa0=";
+    hash = "sha256-UWxZEOBB79HOYd09sD+cO7/D6vJsgn5EyrLKJWcoIms=";
   };
 
   nativeBuildInputs = [
