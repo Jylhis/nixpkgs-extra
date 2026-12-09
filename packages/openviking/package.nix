@@ -12,16 +12,16 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "openviking";
-  version = "0.5.7";
+  version = "0.5.8";
 
   src = fetchFromGitHub {
     owner = "volcengine";
     repo = "OpenViking";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-Wft82RGhgTLQ8UWd+3USgG9pML11cJucLsyWPkf250o=";
+    hash = "sha256-MyE2IB9impG9KswC8FV8ui11h3dcbdUwOI32FEOwzWU=";
   };
 
-  cargoHash = "sha256-GMkV236uAYVZNDP8kQC1BTkO04bTK/Y3yBFInS/DnEE=";
+  cargoHash = "sha256-Hj4bjtW2LCz652QvWUc/2PqC7kAAkYdYkA9C060A37g=";
 
   # The repo is a Cargo workspace (crates/ov_cli, crates/ragfs,
   # crates/ragfs-python). Build and test only the CLI crate so we never
