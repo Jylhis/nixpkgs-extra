@@ -7633,7 +7633,7 @@ pkgs.arize-phoenix
 
 
 Port of the OTLP/gRPC collector\. Phoenix cannot disable it\. The packaged
-server binds it to ` services.phoenix.host ` (PHOENIX_GRPC_HOST),
+server binds it to ` services.phoenix.host ` (PHOENIX_HOST),
 and while that is a loopback address the unit may use loopback traffic
 only (` IPAddressDeny `)\.
 
@@ -7659,7 +7659,7 @@ only (` IPAddressDeny `)\.
 
 
 
-Address the web UI, REST API and OTLP/HTTP collector bind to\.
+Address the web UI, REST API and both OTLP collectors (HTTP and gRPC) bind to\.
 
 
 

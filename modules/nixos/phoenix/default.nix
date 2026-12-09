@@ -132,7 +132,7 @@ in
     host = lib.mkOption {
       type = lib.types.str;
       default = "127.0.0.1";
-      description = "Address the web UI, REST API and OTLP/HTTP collector bind to.";
+      description = "Address the web UI, REST API and both OTLP collectors (HTTP and gRPC) bind to.";
     };
 
     port = lib.mkOption {
@@ -146,7 +146,7 @@ in
       default = 4317;
       description = ''
         Port of the OTLP/gRPC collector. Phoenix cannot disable it. The packaged
-        server binds it to {option}`services.phoenix.host` (PHOENIX_GRPC_HOST),
+        server binds it to {option}`services.phoenix.host` (PHOENIX_HOST),
         and while that is a loopback address the unit may use loopback traffic
         only (`IPAddressDeny`).
       '';
@@ -283,7 +283,6 @@ in
           PHOENIX_HOST = cfg.host;
           PHOENIX_PORT = toString cfg.port;
           PHOENIX_GRPC_PORT = toString cfg.grpcPort;
-          PHOENIX_GRPC_HOST = if lib.hasInfix ":" cfg.host then "[${cfg.host}]" else cfg.host;
           PHOENIX_ROOT_URL = cfg.url;
           PHOENIX_WORKING_DIR = workingDir;
           PHOENIX_SQL_DATABASE_URL = "sqlite:///${workingDir}/phoenix.db";

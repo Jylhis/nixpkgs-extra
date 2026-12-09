@@ -54,7 +54,7 @@ testers.runNixOSTest {
         "PHOENIX_ENABLE_AUTH=true",
         "PHOENIX_TELEMETRY_ENABLED=false",
         "PHOENIX_ALLOW_EXTERNAL_RESOURCES=false",
-        "PHOENIX_GRPC_HOST=127.0.0.1",
+        "PHOENIX_HOST=127.0.0.1",
     ):
         assert want in env, (want, env)
 
