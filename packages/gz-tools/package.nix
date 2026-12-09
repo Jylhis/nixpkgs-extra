@@ -1,5 +1,8 @@
 # Gazebo's `gz` command-line front end (Jetty, gz-tools 2), which dispatches
 # to the subcommands other Gazebo libraries install.
+# nixpkgs master ships gz-tools. Once flake.lock has it, the CMAKE_INSTALL_*DIR
+# and USE_SYSTEM_BACKWARDCPP flags move to overrides/gz-tools.nix and this
+# directory goes (no-nixpkgs-clash).
 {
   lib,
   stdenv,
@@ -8,7 +11,11 @@
   gz-cmake,
   backward-cpp,
   ruby,
+  ctestCheckHook,
+  versionCheckHook,
   nix-update-script,
+  replaceVarsWith,
+  testers,
 }:
 
 stdenv.mkDerivation (finalAttrs: {
@@ -44,17 +51,56 @@ stdenv.mkDerivation (finalAttrs: {
     (lib.cmakeBool "USE_SYSTEM_BACKWARDCPP" true)
   ];
 
+  setupHook = ./setup-hook.sh;
+
+  env = {
+    # `gz` globs `$GZ_CONFIG_PATH/*.yaml`, so this has to be a directory.
+    GZ_CONFIG_PATH = replaceVarsWith {
+      name = "test.yaml";
+      dir = ".";
+      src = ./test.yml;
+      replacements = {
+        inherit (finalAttrs) version;
+      };
+    };
+  };
+
   doCheck = true;
-  nativeCheckInputs = [ ruby ];
+  nativeCheckInputs = [
+    ruby
+    ctestCheckHook
+  ];
+
+  doInstallCheck = true;
+  nativeInstallCheckInputs = [ versionCheckHook ];
+  versionCheckProgramArg = "--help";
+  versionCheckKeepEnvironment = "GZ_CONFIG_PATH";
 
   passthru = {
     category = "Robotics";
-    updateScript = nix-update-script { extraArgs = [ "--version-regex=gz-tools2_([0-9.]+)$" ]; };
+    updateScript = nix-update-script {
+      extraArgs = [
+        "--version-regex"
+        "gz-tools${lib.versions.major finalAttrs.version}_([0-9.]+)$"
+      ];
+    };
+    tests.smoke = testers.runCommand {
+      name = "gz-tools-smoke-test";
+      nativeBuildInputs = [ finalAttrs.finalPackage ];
+      inherit (finalAttrs) env;
+      script = ''
+        gz --commands | grep -F "testcmd"
+        gz help | grep -F "testcmd"
+        gz help | grep -F "Use 'gz help <command>'"
+        touch $out
+      '';
+    };
   };
 
   meta = {
     description = "Command-line front end for Gazebo libraries";
     homepage = "https://github.com/gazebosim/gz-tools";
+    downloadPage = "https://github.com/gazebosim/gz-tools";
     changelog = "https://github.com/gazebosim/gz-tools/blob/${finalAttrs.src.tag}/Changelog.md";
     license = lib.licenses.asl20;
     sourceProvenance = [ lib.sourceTypes.fromSource ];
