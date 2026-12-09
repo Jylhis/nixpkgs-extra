@@ -117,8 +117,11 @@ stdenv.mkDerivation (finalAttrs: {
     homepage = "https://github.com/FastFlowLM/FastFlowLM";
     changelog = "https://github.com/FastFlowLM/FastFlowLM/releases/tag/v${finalAttrs.version}";
     # Code is MIT (LICENSE_RUNTIME.txt). The xclbin kernels are only
-    # redistributable unmodified (LICENSE_BINARY.txt, unfreeRedistributable).
-    license = lib.licenses.mit;
+    # redistributable unmodified (LICENSE_BINARY.txt).
+    license = with lib.licenses; [
+      mit
+      unfreeRedistributable
+    ];
     sourceProvenance = [
       lib.sourceTypes.fromSource
       lib.sourceTypes.binaryNativeCode

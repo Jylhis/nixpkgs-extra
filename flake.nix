@@ -37,12 +37,15 @@
         import nixpkgs {
           inherit system;
           # The arize-phoenix packages are Elastic License 2.0 (source
-          # available, unfree to nixpkgs), and a few NVIDIA tools here are
-          # unfree binaries. Allow that licence and those packages by name
-          # only, so any other unfree dependency still fails evaluation here.
+          # available, unfree to nixpkgs), and a few NVIDIA and AMD NPU tools
+          # here are unfree binaries. Allow that licence and those packages by
+          # name only, so any other unfree dependency still fails evaluation.
           config.allowUnfreePredicate =
             pkg:
-            lib.elem (lib.getName pkg) [ "nvidia-cli" ]
+            lib.elem (lib.getName pkg) [
+              "nvidia-cli"
+              "fastflowlm"
+            ]
             || lib.all (l: (l.shortName or "") == "elastic20") (lib.toList (pkg.meta.license or [ ]));
         }
       );
