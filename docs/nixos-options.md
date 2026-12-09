@@ -234,6 +234,12 @@ Set false for GPU-only hosts, e\.g\. RDNA3 iGPUs (Radeon 780M /
 Phoenix / Hawk Point) that lack an XDNA-2 NPU, to keep the
 Vulkan/ROCm backends without pulling in the XRT closure\.
 
+The mainline amdxdna driver does not support NPU firmware 7\.2 or
+newer: with it ` /dev/accel/accel0 ` is missing and XRT finds no
+device\. The firmware version cannot be seen at evaluation time, so
+the module does not warn\. See
+[https://gitlab\.freedesktop\.org/drm/amd/-/issues/5009](https://gitlab\.freedesktop\.org/drm/amd/-/issues/5009)\.
+
 
 
 *Type:*
