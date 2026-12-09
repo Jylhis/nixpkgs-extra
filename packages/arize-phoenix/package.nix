@@ -23,7 +23,8 @@
 }:
 
 let
-  py = python3.pkgs;
+  # The openinference pins evals needs; see ../arize-phoenix-evals.
+  py = python3.pkgs.overrideScope arize-phoenix-evals.pythonOverrides;
 
   # Build a wheel nixpkgs does not ship or ships too old. The runtime
   # dependency gate is off because the pins cross-reference each other.

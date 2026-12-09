@@ -8,9 +8,43 @@
   nix-update-script,
 }:
 
-python3Packages.buildPythonPackage (finalAttrs: {
+let
+  # nixpkgs ships openinference-semantic-conventions 0.1.32; evals needs the
+  # span kinds added in 0.1.41 and arize-phoenix asks for 0.1.46. The
+  # instrumentation's 0.1.57 tests fail against that, and arize-phoenix asks
+  # for 0.1.60. Each pin applies only while the caller's set is older.
+  pins = {
+    openinference-semantic-conventions = {
+      version = "0.1.48";
+      hash = "sha256-n6ZCoMF7joxrImgVPLAsF94OEBWZi+AV8jhMeZl/Dys=";
+    };
+    openinference-instrumentation = {
+      version = "0.1.84";
+      hash = "sha256-n6ZCoMF7joxrImgVPLAsF94OEBWZi+AV8jhMeZl/Dys=";
+    };
+  };
+
+  pythonOverrides =
+    _: prev:
+    lib.mapAttrs (
+      name: pin:
+      if lib.versionOlder prev.${name}.version pin.version then
+        prev.${name}.overridePythonAttrs (old: {
+          inherit (pin) version;
+          src = old.src.override {
+            tag = "python-${name}-v${pin.version}";
+            inherit (pin) hash;
+          };
+        })
+      else
+        prev.${name}
+    ) pins;
+
+  py = python3Packages.overrideScope pythonOverrides;
+in
+py.buildPythonPackage (finalAttrs: {
   pname = "arize-phoenix-evals";
-  version = "3.9.3";
+  version = "3.10.0";
   format = "wheel";
 
   src = fetchPypi {
@@ -19,10 +53,10 @@ python3Packages.buildPythonPackage (finalAttrs: {
     format = "wheel";
     dist = "py3";
     python = "py3";
-    hash = "sha256-LG38ql9jVfDMGjV4KtIIfDm4WseJYxWRClDt2hwJFno=";
+    hash = "sha256-ZUiyuNJY5zHQu3F6HQWu9SvxPBoDn1ifgM9OvDqDRgw=";
   };
 
-  dependencies = with python3Packages; [
+  dependencies = with py; [
     jsonpath-ng
     openinference-instrumentation
     openinference-semantic-conventions
@@ -41,6 +75,7 @@ python3Packages.buildPythonPackage (finalAttrs: {
   passthru = {
     category = "Observability";
     library = true;
+    inherit pythonOverrides;
     updateScript = nix-update-script {
       extraArgs = [
         "--url"
