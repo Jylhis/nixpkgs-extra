@@ -10,7 +10,7 @@
 
 python3Packages.buildPythonPackage (finalAttrs: {
   pname = "arize-phoenix-otel";
-  version = "0.17.2";
+  version = "0.17.3";
   format = "wheel";
 
   src = fetchPypi {
@@ -19,7 +19,7 @@ python3Packages.buildPythonPackage (finalAttrs: {
     format = "wheel";
     dist = "py3";
     python = "py3";
-    hash = "sha256-1Nh7mNZ/qSjZVM27HQv58195osZXKuesofbEMFEPL5k=";
+    hash = "sha256-UR6mJm3PdUnMIhWrj1RAFScgSKaRv0y3XdPrn3WADHM=";
   };
 
   dependencies = with python3Packages; [
