@@ -12,7 +12,7 @@
 
 python3Packages.buildPythonPackage (finalAttrs: {
   pname = "robotframework-robocop";
-  version = "9.1.2";
+  version = "9.5.1";
   format = "wheel";
 
   src = fetchPypi {
@@ -21,7 +21,7 @@ python3Packages.buildPythonPackage (finalAttrs: {
     format = "wheel";
     dist = "py3";
     python = "py3";
-    hash = "sha256-FSzRpmn06BU5JA/z9cVP/ZPRjJ+OwBJg0hAlS/nmnCw=";
+    hash = "sha256-C7doUzhe6ChWonwdMdFZCMiLatnmpaShLdiLtiuKkOI=";
   };
 
   dependencies = with python3Packages; [
@@ -49,7 +49,12 @@ python3Packages.buildPythonPackage (finalAttrs: {
 
   passthru = {
     category = "Developer tools";
-    updateScript = nix-update-script { };
+    updateScript = nix-update-script {
+      extraArgs = [
+        "--url"
+        "mirror://pypi/r/robotframework_robocop"
+      ];
+    };
   };
 
   meta = {
