@@ -33,13 +33,13 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "fastflowlm";
-  version = "1.0.13";
+  version = "1.0.15";
 
   src = fetchFromGitHub {
     owner = "FastFlowLM";
     repo = "FastFlowLM";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-4HFqZrHGo1Kpeyku6LRqWrDnrCb31fbhmBDVGRkdxDg=";
+    hash = "sha256-e/SVk9LZS/71gZu5XpCUTGOhipfqZRFmRsh57oVVLa4=";
     fetchSubmodules = true;
   };
 
