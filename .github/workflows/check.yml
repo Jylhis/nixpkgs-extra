@@ -133,13 +133,13 @@ jobs:
             max-jobs = 1
             build-dir = /nix/build
       # Pushes everything this job builds. Without the secret (pull requests
-      # from forks) it only pulls. nvidia-cli is an unfree binary NVIDIA
-      # doesn't let us redistribute, so it and its source stay out.
+      # from forks) it only pulls. nvidia-cli and vibe-desktop are unfree
+      # binaries we may not redistribute, so they and their sources stay out.
       - uses: cachix/cachix-action@38b082610b782e7e93e209c35fd730d399dee866 # v17
         with:
           name: jylhis-extra
           authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
-          pushFilter: nvidia-cli
+          pushFilter: nvidia-cli|vibe-desktop
       # Builds only the checks whose outputs no substituter has yet, without
       # downloading the cached ones: a change to one package builds that
       # package, its tests and whatever depends on it, plus the lints that

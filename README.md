@@ -100,6 +100,7 @@ Option references: [NixOS modules](docs/nixos-options.md),
 ### Desktop applications
 
 - [`mermaid-live-editor`](packages/mermaid-live-editor/package.nix): Live editor for Mermaid diagrams ([homepage](https://github.com/mermaid-js/mermaid-live-editor))
+- [`vibe-desktop`](packages/vibe-desktop/package.nix): Desktop client for Mistral AI Vibe ([homepage](https://docs.mistral.ai/vibe/code/desktop/linux))
 
 ### Developer tools
 

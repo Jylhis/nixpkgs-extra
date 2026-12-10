@@ -69,12 +69,12 @@ jobs:
         with:
           persist-credentials: false
       - uses: nixbuild/nix-quick-install-action@e0ea8f6061c766e5c1d927cea8be769a1c5108a9 # v36
-      # nvidia-cli stays out of the public cache, as in check.yml.
+      # nvidia-cli and vibe-desktop stay out of the public cache, as in check.yml.
       - uses: cachix/cachix-action@38b082610b782e7e93e209c35fd730d399dee866 # v17
         with:
           name: jylhis-extra
           authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
-          pushFilter: nvidia-cli
+          pushFilter: nvidia-cli|vibe-desktop
       - name: nix-update
         id: update
         env:

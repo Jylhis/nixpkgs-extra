@@ -45,6 +45,7 @@
             lib.elem (lib.getName pkg) [
               "nvidia-cli"
               "fastflowlm"
+              "vibe-desktop"
             ]
             || lib.all (l: (l.shortName or "") == "elastic20") (lib.toList (pkg.meta.license or [ ]));
         }
