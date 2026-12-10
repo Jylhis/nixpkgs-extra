@@ -1105,6 +1105,122 @@ pkgs.nix-ccache.override { cacheDir = config.programs.ccache.cacheDir; }
 
 
 
+## programs\.vibe-desktop\.enable
+
+
+
+Whether to enable Vibe Desktop, the Mistral AI desktop client (unfree: allow it in ` nixpkgs.config `)\.
+
+
+
+*Type:*
+boolean
+
+
+
+*Default:*
+
+```nix
+false
+```
+
+
+
+*Example:*
+
+```nix
+true
+```
+
+*Declared by:*
+ - [\<nixpkgs-extra/modules/nixos/vibe-desktop/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/vibe-desktop/default.nix)
+
+
+
+## programs\.vibe-desktop\.package
+
+
+
+The vibe-desktop package\.
+
+
+
+*Type:*
+package
+
+
+
+*Default:*
+
+```nix
+pkgs.vibe-desktop
+```
+
+*Declared by:*
+ - [\<nixpkgs-extra/modules/nixos/vibe-desktop/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/vibe-desktop/default.nix)
+
+
+
+## programs\.vibe-desktop\.commandLineArgs
+
+
+
+Arguments added to every launch of the app\. Each element is one
+argument and is shell-escaped\. The package must accept a
+` commandLineArgs ` override argument\.
+
+
+
+*Type:*
+list of string
+
+
+
+*Default:*
+
+```nix
+[ ]
+```
+
+
+
+*Example:*
+
+```nix
+[
+  "--password-store=gnome-libsecret"
+]
+```
+
+*Declared by:*
+ - [\<nixpkgs-extra/modules/nixos/vibe-desktop/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/vibe-desktop/default.nix)
+
+
+
+## programs\.vibe-desktop\.finalPackage
+
+
+
+The package with ` commandLineArgs ` applied\. It is the one installed\.
+
+
+
+*Type:*
+package *(read only)*
+
+
+
+*Default:*
+
+```nix
+the package with commandLineArgs applied
+```
+
+*Declared by:*
+ - [\<nixpkgs-extra/modules/nixos/vibe-desktop/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/nixos/vibe-desktop/default.nix)
+
+
+
 ## security\.u2fKey\.enable
 
 
