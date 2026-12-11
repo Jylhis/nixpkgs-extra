@@ -86,8 +86,20 @@ stdenv.mkDerivation (finalAttrs: {
   ];
   # The Python tests import gz.transport from the install prefix (its
   # package files are only assembled on install), so they run in
-  # installCheckPhase instead.
-  disabledTests = pythonTests;
+  # installCheckPhase instead. The two zenoh tests that wait for peer
+  # discovery time out in the build sandbox.
+  disabledTests =
+    pythonTests
+    ++
+      lib.concatMap
+        (t: [
+          "INTEGRATION_${t}"
+          "check_INTEGRATION_${t}"
+        ])
+        [
+          "zenohPublisherLeak"
+          "zenohSrvCallEmptyReply"
+        ];
 
   doInstallCheck = true;
   # gz.msgs (and gz.math through it) live outside site-packages.
