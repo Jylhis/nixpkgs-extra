@@ -55,12 +55,18 @@ The root `default.nix` keeps the packages under `packages`.
 
 ### Binary cache
 
-CI pushes builds to the `jylhis-extra` Cachix cache:
+CI pushes builds to the `jylhis-extra` Cachix cache and reads
+`nix.j10s.io/jylhis`, the public build-cache-store cache of the Jylhis
+projects, first:
 
 ```nix
 nix.settings = {
-  extra-substituters = [ "https://jylhis-extra.cachix.org" ];
+  extra-substituters = [
+    "https://nix.j10s.io/jylhis"
+    "https://jylhis-extra.cachix.org"
+  ];
   extra-trusted-public-keys = [
+    "nix.j10s.io-jylhis-1:3WEtBoXI0ZeR93xQ28UsWR26kz1yjihMNlwBLAn3GjI="
     "jylhis-extra.cachix.org-1:fG6wVx1e7AaS7vodJoR+0Lk2nhISY3NzGDMAZ2veXKk="
   ];
 };
