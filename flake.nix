@@ -86,6 +86,7 @@
       apps = eachSystem (system: {
         lint-commits = {
           type = "app";
+          meta.description = "Check commit subjects against nixpkgs' rules";
           program = lib.getExe (
             import ./scripts/lint-commits/package.nix {
               pkgs = pkgsFor.${system};
@@ -95,10 +96,12 @@
         };
         nur-eval = {
           type = "app";
+          meta.description = "Run NUR's evaluation check";
           program = lib.getExe (import ./scripts/nur-eval/package.nix { pkgs = pkgsFor.${system}; });
         };
         update = {
           type = "app";
+          meta.description = "Update packages with nix-update, build them and regenerate the docs";
           program = lib.getExe (
             import ./scripts/update.nix {
               pkgs = pkgsFor.${system};
@@ -108,6 +111,7 @@
         };
         update-docs = {
           type = "app";
+          meta.description = "Regenerate the README package list and the option docs";
           program = lib.getExe (
             import ./scripts/update-docs.nix {
               pkgs = pkgsFor.${system};
