@@ -12,7 +12,7 @@
 
 python3Packages.buildPythonPackage (finalAttrs: {
   pname = "arize-phoenix-client";
-  version = "3.8.0";
+  version = "5.0.0";
   format = "wheel";
 
   src = fetchPypi {
@@ -21,7 +21,7 @@ python3Packages.buildPythonPackage (finalAttrs: {
     format = "wheel";
     dist = "py3";
     python = "py3";
-    hash = "sha256-N5+buTfw7k1C1ER+ZZ4qAk0X8rpGnId+N/cPkJ7LUrg=";
+    hash = "sha256-37P4XOSlBOtOeNlqMsMWaPPIcho5XG6y7DeZ/jVCIeA=";
   };
 
   dependencies = with python3Packages; [
