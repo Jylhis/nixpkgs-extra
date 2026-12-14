@@ -22,13 +22,13 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "gz-fuel-tools";
-  version = "11.0.1";
+  version = "11.0.2";
 
   src = fetchFromGitHub {
     owner = "gazebosim";
     repo = "gz-fuel-tools";
     tag = "gz-fuel-tools${lib.versions.major finalAttrs.version}_${finalAttrs.version}";
-    hash = "sha256-Kd1+zJzHQrhq2aMymSGKMuDSEmolxbECFkXEtjWbEbw=";
+    hash = "sha256-DFcVQt7N4vxCgOpQhkVrU980bw42gwOsfKK/DlGixDg=";
   };
 
   strictDeps = true;
