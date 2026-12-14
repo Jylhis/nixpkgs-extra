@@ -71,6 +71,8 @@ jobs:
   # Evaluates every flake output without building: the
   # output shape checks of nix flake check that the check job's
   # nix-fast-build skips (modules, overlays, apps, devShells, formatter).
+  # Import from derivation is off, as in Nixpkgs and NUR, so an output that
+  # builds during evaluation fails here instead of in an upstream PR.
   eval:
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -79,7 +81,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: nixbuild/nix-quick-install-action@e0ea8f6061c766e5c1d927cea8be769a1c5108a9 # v36
-      - run: nix flake check --no-build
+      - run: nix flake check --no-build --option allow-import-from-derivation false
 
   check:
     needs: format
