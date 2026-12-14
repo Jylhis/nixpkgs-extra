@@ -14,7 +14,7 @@
 }:
 
 let
-  version = "2.8.0";
+  version = "2.9.0";
 
   # The wheels under-declare sibling requirements and several require the
   # `robotcode` meta wheel, supplied only by the assembled package below, so
@@ -39,10 +39,10 @@ let
   robocop = robotframework-robocop.override { python3Packages = py; };
 
   wheels = rec {
-    core = wheel "robotcode-core" "sha256-3EnM6mj/8jyb27d4GqPhTyu8jzZWLPFQTd47NjBYYl4=" [
+    core = wheel "robotcode-core" "sha256-YxXIwsfBYEshrKSoOlJjVLWRrK4MtteCRKCWzfV1O4g=" [
       py.typing-extensions
     ];
-    plugin = wheel "robotcode-plugin" "sha256-Xr46nC2l8/Zu/P0nBXxnxiZB2R5zws52hOUujpjJwaM=" (
+    plugin = wheel "robotcode-plugin" "sha256-XN2cbgQenX8HscOk7pmF9hw48knRIozcnMPoZiLlkew=" (
       with py;
       [
         click
@@ -52,42 +52,42 @@ let
         tomli-w
       ]
     );
-    robot = wheel "robotcode-robot" "sha256-2ZKTfS0vlJ8mexnQnrzoJabcBSPz+3pVaQuxSHSIw+Q=" [
+    robot = wheel "robotcode-robot" "sha256-SNmq+AEqu0p74SthQTS4nAb2TPjOAua9JTcSX/SZLQc=" [
       py.platformdirs
       py.robotframework
       core
     ];
-    jsonrpc2 = wheel "robotcode-jsonrpc2" "sha256-XJBm3RSauM9jmG4w2+SzgCaAt+WGZuG8iReUFMhJKlc=" [
+    jsonrpc2 = wheel "robotcode-jsonrpc2" "sha256-U/BOMI4kYpJOK4Ljd7R1e8dvETMrc+9ZEPhXphDnj+w=" [
       core
     ];
-    modifiers = wheel "robotcode-modifiers" "sha256-pGDCHe4JMPOdYoL/0qk8dtoTycFqdLBYw4fngroPzvg=" [
+    modifiers = wheel "robotcode-modifiers" "sha256-0WD8pS+8KZBrYpkTxUgcHp2b/iAkrtTnWTH9Aq9986g=" [
       py.robotframework
     ];
-    analyze = wheel "robotcode-analyze" "sha256-Ha6cFJlDjEVxIRxFsUMBczI5eQ+eFBaXlh1yskZC/3M=" [
+    analyze = wheel "robotcode-analyze" "sha256-MpPTiVS0D81j7YHvw0dnf9SqLTVcSCmYUbsGdzlTKFU=" [
       plugin
       robot
     ];
-    runner = wheel "robotcode-runner" "sha256-rsKl2biVfH/J+eTtYgPxrvboWIlanLpFFE3kv77N/os=" [
+    runner = wheel "robotcode-runner" "sha256-YUbsnXm1Kh9qE75fjUo/bUCOSWK3GxRVMQazEd95KFU=" [
       modifiers
       plugin
       robot
     ];
     language-server =
-      wheel "robotcode-language-server" "sha256-lbR43+VH+4V78yEoURfpxgXpaAM8oybEOeCqCRSf5/4="
+      wheel "robotcode-language-server" "sha256-Xe2eGXCG7DmPL/nJdKlOVNCmAhcyPgG+aKmqDcTysRg="
         [
           analyze
           jsonrpc2
           robot
         ];
-    debugger = wheel "robotcode-debugger" "sha256-q8OJqubO3kFved9Jz4QLbgIPLGxDvVcuJwDjB95gRfE=" [
+    debugger = wheel "robotcode-debugger" "sha256-vpCn2MIJaP0KHcv6tKYf3epHNiSzbBom9L5cH9er4yM=" [
       jsonrpc2
       runner
     ];
-    repl = wheel "robotcode-repl" "sha256-55ZnFeIbCY5iHBw+QSnxmYE/GG1wBEqTFmdbcdjZPZ8=" [
+    repl = wheel "robotcode-repl" "sha256-iPHYcdgnmLvljEC2iV2JbF2fNMyKIGVdLVXIqXr9AP8=" [
       py.prompt-toolkit
       runner
     ];
-    repl-server = wheel "robotcode-repl-server" "sha256-It5N1TQmoLfEswHYNdcDE4txJUYPLRnC5QZh59ropkM=" [
+    repl-server = wheel "robotcode-repl-server" "sha256-LPxriFtiHR5eJCLdfw1Kdr9Yha2OBmho8NicZIEvn8k=" [
       jsonrpc2
       runner
     ];
@@ -104,7 +104,7 @@ py.buildPythonPackage {
     format = "wheel";
     dist = "py3";
     python = "py3";
-    hash = "sha256-ctjqmVUS6S65694zR7D+T1DwpOwn6rsMMU7hCLeY4VQ=";
+    hash = "sha256-IpWLeXKgaE9pQWDqRJtBrp2AfmB1bURJ+u1YvqpuP80=";
   };
 
   # The `all` extra: every subcommand plus robocop for linting.
