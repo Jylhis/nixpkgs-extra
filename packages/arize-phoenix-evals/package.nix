@@ -44,7 +44,7 @@ let
 in
 py.buildPythonPackage (finalAttrs: {
   pname = "arize-phoenix-evals";
-  version = "3.10.0";
+  version = "5.0.0";
   format = "wheel";
 
   src = fetchPypi {
@@ -53,7 +53,7 @@ py.buildPythonPackage (finalAttrs: {
     format = "wheel";
     dist = "py3";
     python = "py3";
-    hash = "sha256-ZUiyuNJY5zHQu3F6HQWu9SvxPBoDn1ifgM9OvDqDRgw=";
+    hash = "sha256-aDFD0aKJiq9BTl2g6WshkdIxr+7jTeHierErGcjQ8rA=";
   };
 
   dependencies = with py; [
