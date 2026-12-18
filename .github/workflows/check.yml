@@ -127,7 +127,7 @@ jobs:
       # A multi-user install: nix-eval-jobs from nixpkgs links a newer Nix
       # than the runner's, and without a daemon it waits forever for an
       # exclusive store lock to migrate the database. It also enables KVM.
-      - uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877 # v32.1.0
+      - uses: cachix/install-nix-action@f0447bf06aa65bf41cbcb8dc59be1676534b620c # v32.1.1
         with:
           # One build at a time, so two heavy builds never share the memory.
           # Build directories go on the /nix volume too, not /tmp on /.
