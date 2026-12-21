@@ -15,19 +15,19 @@
 
 buildNpmPackage (finalAttrs: {
   pname = "openhands";
-  version = "1.54.0";
+  version = "1.57.0";
   __structuredAttrs = true;
   strictDeps = true;
 
   src = fetchgit {
     url = "https://github.com/OpenHands/OpenHands.git";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-kQkT2dXI6xqP04hBuGkAYlFY3ISky2v6/XUphTnH49g=";
+    hash = "sha256-O/DbdECdbbkbpW5W6snahPaMTPB1R7eJTnLWMu9x52g=";
   };
 
   npmDepsFetcherVersion = 2;
   # Refresh with `lib.fakeHash` if the pin or lockfile changes.
-  npmDepsHash = "sha256-Q13lOyiJ+wXiFIQsam2XRoSH3BCEL8DdLYegGYBSVI4=";
+  npmDepsHash = "sha256-68KRpz9xKF2fpyT9S4JYXA2emWGkgLBpWrAFhO4+4XE=";
 
   # husky (prepare hook) and the electron binary download, neither of which
   # the web build needs.
