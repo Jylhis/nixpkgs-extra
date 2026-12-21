@@ -88,13 +88,13 @@ let
 in
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "lazylibrarian";
-  version = "0-unstable-2026-12-11";
+  version = "0-unstable-2026-12-20";
 
   src = fetchFromGitLab {
     owner = "LazyLibrarian";
     repo = "LazyLibrarian";
-    rev = "a01447597581f03f6846f0c5f2993db2f3ab193b";
-    hash = "sha256-ymesIU+Y3N1Ug5XAKAa/KBrZPkt0tpg5t6HMT/CXTT8=";
+    rev = "05e43927ff5095eccbe82898783e59b0f92a295e";
+    hash = "sha256-oErjUIPXNnv6UMGG+BwMiuWU+aFNf0FofFmpyf1SovM=";
   };
 
   nativeBuildInputs = [ makeWrapper ];
