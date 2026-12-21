@@ -38,13 +38,13 @@
   withDesktopApp ? true,
 }:
 let
-  version = "2026.50.10";
+  version = "2026.51.5";
 
   src = fetchFromGitHub {
     owner = "lemonade-sdk";
     repo = "lemonade";
     tag = "v${version}";
-    hash = "sha256-FQ8tUIwNZgSli62EIuy/zCYmbz3TocDjgv2jncv6b6E=";
+    hash = "sha256-YS4PFIu3/YQUSvk0Kle9vIAkCy+eaHPgl1MW1Ztjym0=";
   };
 
   web-app = callPackage ./web-app.nix { inherit src version; };
