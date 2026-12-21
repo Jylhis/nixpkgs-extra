@@ -1,8 +1,10 @@
 # Gazebo's `gz` command-line front end (Jetty, gz-tools 2), which dispatches
 # to the subcommands other Gazebo libraries install.
-# nixpkgs master ships gz-tools. Once flake.lock has it, the CMAKE_INSTALL_*DIR
-# and USE_SYSTEM_BACKWARDCPP flags move to overrides/gz-tools.nix and this
-# directory goes (no-nixpkgs-clash).
+# nixpkgs ships gz-tools 2.0.4 too, without the CMAKE_INSTALL_*DIR and
+# USE_SYSTEM_BACKWARDCPP flags or the GZ_CONFIG_PATH setup hook, so this one is
+# internal (packages/default.nix): gz-transport, gz-fuel-tools and sdformat
+# build against it, and it is not exported. Once nixpkgs takes these fixes,
+# drop this directory and let them use pkgs.gz-tools.
 {
   lib,
   stdenv,
