@@ -13,13 +13,16 @@ let
   # Built for other packages here, never exported: they would shadow nixpkgs
   # attributes or are helpers (haxe-lib; haxe-hxcpp, also used by
   # overrides/haxePackages.nix; openhands-python, the Python env of
-  # openhands). Static, because the overlay must know the
-  # attribute names without evaluating any package.
+  # openhands; gz-tools, whose nixpkgs build lacks the install dirs and
+  # setup hook that gz-transport, gz-fuel-tools and sdformat need). Static,
+  # because the overlay must know the attribute names without evaluating any
+  # package.
   internal = [
     "libwebsockets_4_5"
     "haxe-lib"
     "haxe-hxcpp"
     "openhands-python"
+    "gz-tools"
   ];
 
   names = lib.attrNames (

@@ -151,7 +151,6 @@ Option references: [NixOS modules](docs/nixos-options.md),
 - [`gz-fuel-tools`](packages/gz-fuel-tools/package.nix): Client library and command-line tools for Gazebo Fuel servers ([homepage](https://github.com/gazebosim/gz-fuel-tools))
 - [`gz-msgs`](packages/gz-msgs/package.nix): Protobuf messages for Gazebo robot simulation ([homepage](https://github.com/gazebosim/gz-msgs))
 - [`gz-plugin`](packages/gz-plugin/package.nix): Cross-platform C++ library for dynamically loading Gazebo plugins ([homepage](https://github.com/gazebosim/gz-plugin))
-- [`gz-tools`](packages/gz-tools/package.nix): Command-line front end for Gazebo libraries ([homepage](https://github.com/gazebosim/gz-tools))
 - [`gz-transport`](packages/gz-transport/package.nix): Transport library for Gazebo component communication ([homepage](https://github.com/gazebosim/gz-transport))
 - [`sdformat`](packages/sdformat/package.nix): Simulation Description Format (SDFormat) parser and description files ([homepage](https://github.com/gazebosim/sdformat))
 <!-- END PACKAGES -->
