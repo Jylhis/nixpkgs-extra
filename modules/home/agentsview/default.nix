@@ -98,10 +98,11 @@ let
   };
 
   # Both commands talk to the running daemon (loopback, token from config.toml).
-  maintenanceService = description: args: {
+  # `after` also orders the compaction behind a secrets scan that is still running.
+  maintenanceService = description: args: after: {
     Unit = {
       Description = description;
-      After = [ "agentsview.service" ];
+      After = [ "agentsview.service" ] ++ after;
     };
     Service = {
       Type = "oneshot";
@@ -117,8 +118,8 @@ let
     Unit.Description = description;
     Timer = {
       OnCalendar = onCalendar;
-      Persistent = true;
-      RandomizedDelaySec = "1h";
+      Persistent = cfg.maintenance.persistent;
+      RandomizedDelaySec = cfg.maintenance.randomizedDelaySec;
     };
     Install.WantedBy = [ "timers.target" ];
   };
@@ -352,6 +353,29 @@ in
         description = "Run the periodic secrets scan and database compaction.";
       };
 
+      persistent = lib.mkOption {
+        type = lib.types.bool;
+        default = false;
+        description = ''
+          Whether a timer that was missed while the machine was off runs at the
+          next boot (`Persistent=`). Off by default: with it on, a machine that
+          was down over the schedule starts the secrets scan and the compaction
+          together with the rest of the boot catch-up, a burst of IO the user
+          feels. The next regular run picks up what a missed one left, because
+          both commands work on the whole archive. Turn it on only for a machine
+          that is rarely up at the scheduled time.
+        '';
+      };
+
+      randomizedDelaySec = lib.mkOption {
+        type = lib.types.str;
+        default = "30min";
+        description = ''
+          Random delay added to each timer (`RandomizedDelaySec=`). Keep it below
+          the gap between the two schedules so they cannot overlap.
+        '';
+      };
+
       secretsScan.onCalendar = lib.mkOption {
         type = lib.types.str;
         default = "daily";
@@ -363,8 +387,13 @@ in
 
       compact.onCalendar = lib.mkOption {
         type = lib.types.str;
-        default = "weekly";
-        description = "Schedule of `agentsview db compact --yes`.";
+        default = "Sun 04:30";
+        description = ''
+          Schedule of `agentsview db compact --yes`. A fixed time well after the
+          secrets scan (daily at 00:00) rather than `weekly`, which is Monday
+          00:00 and fires together with it. The compaction service also orders
+          itself after the scan service.
+        '';
       };
     };
 
@@ -470,10 +499,12 @@ in
           };
 
           agentsview-secrets-scan = lib.mkIf cfg.maintenance.enable (
-            maintenanceService "agentsview secrets scan" "secrets scan --backfill"
+            maintenanceService "agentsview secrets scan" "secrets scan --backfill" [ ]
           );
           agentsview-compact = lib.mkIf cfg.maintenance.enable (
-            maintenanceService "agentsview database compaction" "db compact --yes"
+            maintenanceService "agentsview database compaction" "db compact --yes" [
+              "agentsview-secrets-scan.service"
+            ]
           );
         };
 
