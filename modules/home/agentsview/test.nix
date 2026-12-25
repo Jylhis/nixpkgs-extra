@@ -216,7 +216,14 @@ let
       (expect (
         on.systemd.user.timers.agentsview-secrets-scan.Timer.OnCalendar == "daily"
       ) "secrets scan schedule")
-      (expect (on.systemd.user.timers.agentsview-compact.Timer.OnCalendar == "weekly") "compact schedule")
+      (expect (
+        on.systemd.user.timers.agentsview-compact.Timer.OnCalendar == "Sun 04:30"
+      ) "compact schedule")
+      (expect (!on.systemd.user.timers.agentsview-compact.Timer.Persistent) "timer catches up at boot")
+      (expect (
+        on.systemd.user.timers.agentsview-secrets-scan.Timer.RandomizedDelaySec == "30min"
+      ) "timer delay")
+      (expect (builtins.elem "agentsview-secrets-scan.service" on.systemd.user.services.agentsview-compact.Unit.After) "compaction not ordered after the scan")
       (expect (lib.hasSuffix "secrets scan --backfill" (lib.concatStringsSep " " (lib.toList on.systemd.user.services.agentsview-secrets-scan.Service.ExecStart))) "secrets scan command")
     ];
     activation = allOf [

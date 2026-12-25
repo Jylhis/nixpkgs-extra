@@ -2670,7 +2670,10 @@ true
 
 
 
-Schedule of ` agentsview db compact --yes `\.
+Schedule of ` agentsview db compact --yes `\. A fixed time well after the
+secrets scan (daily at 00:00) rather than ` weekly `, which is Monday
+00:00 and fires together with it\. The compaction service also orders
+itself after the scan service\.
 
 
 
@@ -2682,7 +2685,62 @@ string
 *Default:*
 
 ```nix
-"weekly"
+"Sun 04:30"
+```
+
+*Declared by:*
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
+
+
+
+## services\.agentsview\.maintenance\.persistent
+
+
+
+Whether a timer that was missed while the machine was off runs at the
+next boot (` Persistent= `)\. Off by default: with it on, a machine that
+was down over the schedule starts the secrets scan and the compaction
+together with the rest of the boot catch-up, a burst of IO the user
+feels\. The next regular run picks up what a missed one left, because
+both commands work on the whole archive\. Turn it on only for a machine
+that is rarely up at the scheduled time\.
+
+
+
+*Type:*
+boolean
+
+
+
+*Default:*
+
+```nix
+false
+```
+
+*Declared by:*
+ - [\<nixpkgs-extra/modules/home/agentsview/default\.nix>](https://github.com/Jylhis/nixpkgs-extra/blob/main/modules/home/agentsview/default.nix)
+
+
+
+## services\.agentsview\.maintenance\.randomizedDelaySec
+
+
+
+Random delay added to each timer (` RandomizedDelaySec= `)\. Keep it below
+the gap between the two schedules so they cannot overlap\.
+
+
+
+*Type:*
+string
+
+
+
+*Default:*
+
+```nix
+"30min"
 ```
 
 *Declared by:*
