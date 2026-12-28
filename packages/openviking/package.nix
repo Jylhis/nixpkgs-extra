@@ -12,13 +12,13 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "openviking";
-  version = "0.5.10";
+  version = "0.6.0";
 
   src = fetchFromGitHub {
     owner = "volcengine";
     repo = "OpenViking";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-xAblmIr81K2uAU5HQ6khVNmZ2qHmrjC0ruJ67wFcp84=";
+    hash = "sha256-nqKbNaKb37hbAhI4sd7ZBVKCQfCelOASIueD3qlQEMA=";
   };
 
   cargoHash = "sha256-TrmjsFucA3lsI3lDjt6BFPywoQE0jP+uhjoA1C6sbB0=";
