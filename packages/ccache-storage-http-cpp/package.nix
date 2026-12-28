@@ -12,13 +12,13 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "ccache-storage-http-cpp";
-  version = "0.11";
+  version = "1.0";
 
   src = fetchFromGitHub {
     owner = "ccache";
     repo = "ccache-storage-http-cpp";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-4CZbTf0cxjLHi7GW2pAFYGm9NmbTAA0OM0IEmTn2Ffk=";
+    hash = "sha256-SGe+35zt1pWYHQuvd1He33MYeOqU/wyS8dAjt+ix1t8=";
   };
 
   nativeBuildInputs = [
