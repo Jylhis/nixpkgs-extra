@@ -23,13 +23,13 @@
 }:
 
 let
-  version = "4.101.0";
+  version = "4.106.0";
 
   src = fetchFromGitHub {
     owner = "langfuse";
     repo = "langfuse";
     tag = "v${version}";
-    hash = "sha256-dX9sr1aqh9cVduUYavns6uEDKGQ2gqJGb+ewbVHjFM0=";
+    hash = "sha256-dCCRDAvNV6FtfMmsjVIJsYukhyKA7gyrBpKWb7L123k=";
   };
 
   pnpm = pnpm_12;
@@ -123,7 +123,7 @@ stdenv.mkDerivation (finalAttrs: {
     inherit pnpm;
     postPatch = dropLockfileSetting;
     fetcherVersion = 4;
-    hash = "sha256-wSkyiaJINetGB+yQvIj08ra+1vBgO88A+5ZUSWVhjWc=";
+    hash = "sha256-tk9XPotbga3XCWY65c9MS/rKlSPxdObdTgZZYVB2VLM=";
   };
 
   nativeBuildInputs = [
