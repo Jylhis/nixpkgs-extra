@@ -111,7 +111,6 @@ Option references: [NixOS modules](docs/nixos-options.md),
 ### Developer tools
 
 - [`ccache-storage-http-cpp`](packages/ccache-storage-http-cpp/package.nix): Remote storage helper for ccache using HTTP/HTTPS servers ([homepage](https://github.com/ccache/ccache-storage-http-cpp))
-- [`create-cloudflare`](packages/create-cloudflare/package.nix): CLI for scaffolding Cloudflare Workers projects, also known as C3 ([homepage](https://github.com/cloudflare/workers-sdk/tree/main/packages/create-cloudflare))
 - [`ellsp`](packages/ellsp/package.nix): Language Server Protocol server for Emacs Lisp ([homepage](https://github.com/elisp-lsp/Ellsp))
 - [`haxe-lime`](packages/haxe-lime/package.nix): Foundational Haxe framework for cross-platform native and web development ([homepage](https://lime.openfl.org/))
 - [`hxp`](packages/hxp/package.nix): Cross-platform build tools for desktop, mobile, web and consoles ([homepage](https://github.com/openfl/hxp))
