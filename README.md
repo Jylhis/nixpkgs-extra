@@ -122,6 +122,7 @@ Option references: [NixOS modules](docs/nixos-options.md),
 
 ### Media
 
+- [`hyperframes`](packages/hyperframes/package.nix): Write videos as HTML and render them to MP4 ([homepage](https://hyperframes.heygen.com))
 - [`lazylibrarian`](packages/lazylibrarian/package.nix): Follows authors and downloads their ebooks, audiobooks and magazines ([homepage](https://lazylibrarian.gitlab.io/))
 
 ### Memory & Code Intelligence
