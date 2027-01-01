@@ -89,6 +89,7 @@ Option references: [NixOS modules](docs/nixos-options.md),
 - [`mem0ai`](packages/mem0ai/package.nix): Long-term memory layer for AI agents ([homepage](https://github.com/mem0ai/mem0))
 - [`openhands`](packages/openhands/package.nix): AI software engineering agent with the Agent Canvas web interface ([homepage](https://github.com/OpenHands/OpenHands))
 - [`openviking-server`](packages/openviking-server/package.nix): Server for OpenViking, a context filesystem for AI agents ([homepage](https://openviking.ai))
+- [`playwright-cli`](packages/playwright-cli/package.nix): Playwright command-line interface for browser automation by coding agents ([homepage](https://github.com/microsoft/playwright-cli))
 
 ### AMD NPU
 
