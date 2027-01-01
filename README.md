@@ -167,6 +167,7 @@ Option references: [NixOS modules](docs/nixos-options.md),
 - [`dotdotpwn`](packages/dotdotpwn/package.nix): Directory traversal fuzzer for HTTP and FTP servers ([homepage](https://github.com/wireghoul/dotdotpwn))
 - [`galeodes`](packages/galeodes/package.nix): Selenium helper that opens pages in a browser and captures them ([homepage](https://github.com/qeeqbox/galeodes))
 - [`paramspider`](packages/paramspider/package.nix): Mine URL parameters from web archives ([homepage](https://github.com/devanshbatham/ParamSpider))
+- [`social-analyzer`](packages/social-analyzer/package.nix): Find a person's profile across social media websites by username ([homepage](https://github.com/qeeqbox/social-analyzer))
 - [`spiderfoot`](packages/spiderfoot/package.nix): OSINT automation tool that collects intelligence about a target ([homepage](https://github.com/smicallef/spiderfoot))
 - [`x8`](packages/x8/package.nix): Hidden HTTP parameter discovery suite ([homepage](https://github.com/Sh1Yo/x8))
 <!-- END PACKAGES -->
