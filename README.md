@@ -121,6 +121,10 @@ Option references: [NixOS modules](docs/nixos-options.md),
 - [`robotframework-robocop`](packages/robotframework-robocop/package.nix): Linter and formatter for Robot Framework ([homepage](https://github.com/MarketSquare/robotframework-robocop))
 - [`workerd`](packages/workerd/package.nix): Cloudflare Workers JavaScript/Wasm runtime ([homepage](https://github.com/cloudflare/workerd))
 
+### Libraries
+
+- [`pythainlp`](packages/pythainlp/package.nix): Thai natural language processing library ([homepage](https://pythainlp.org))
+
 ### Media
 
 - [`hyperframes`](packages/hyperframes/package.nix): Write videos as HTML and render them to MP4 ([homepage](https://hyperframes.heygen.com))
