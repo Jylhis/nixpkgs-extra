@@ -85,8 +85,10 @@ let
 
   # Skipped while nixpkgs' own attribute fails to evaluate (marked broken, or
   # a broken dependency): that is upstream's to fix, not the override's.
-  # Errors in the override itself still fail.
+  # Errors in the override itself still fail. An override that evaluates
+  # where nixpkgs' attribute does not exists to fix that, so it is built.
   upstreamEvaluates = name: (builtins.tryEval (pkgs.${name}.drvPath or null)).success;
+  fixesEvaluation = drv: (builtins.tryEval (drv.drvPath or null)).success;
 
   # An override that returns a package set (grafanaPlugins, haxePackages) is
   # not a derivation: check the members it adds or replaces instead, built as
@@ -94,7 +96,8 @@ let
   overrideChecks =
     let
       buildable = lib.filterAttrs (
-        name: drv: upstreamEvaluates name && lib.meta.availableOn pkgs.stdenv.hostPlatform drv
+        name: drv:
+        (upstreamEvaluates name || fixesEvaluation drv) && lib.meta.availableOn pkgs.stdenv.hostPlatform drv
       ) repo.overrides;
 
       changedMembers =
