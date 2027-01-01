@@ -152,6 +152,10 @@ Option references: [NixOS modules](docs/nixos-options.md),
 - [`gz-plugin`](packages/gz-plugin/package.nix): Cross-platform C++ library for dynamically loading Gazebo plugins ([homepage](https://github.com/gazebosim/gz-plugin))
 - [`gz-transport`](packages/gz-transport/package.nix): Transport library for Gazebo component communication ([homepage](https://github.com/gazebosim/gz-transport))
 - [`sdformat`](packages/sdformat/package.nix): Simulation Description Format (SDFormat) parser and description files ([homepage](https://github.com/gazebosim/sdformat))
+
+### Security
+
+- [`x8`](packages/x8/package.nix): Hidden HTTP parameter discovery suite ([homepage](https://github.com/Sh1Yo/x8))
 <!-- END PACKAGES -->
 
 ## Overrides
