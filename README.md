@@ -123,6 +123,7 @@ Option references: [NixOS modules](docs/nixos-options.md),
 
 ### Libraries
 
+- [`adblockparser`](packages/adblockparser/package.nix): Parser and matcher for Adblock Plus filter rules ([homepage](https://github.com/scrapinghub/adblockparser))
 - [`pythainlp`](packages/pythainlp/package.nix): Thai natural language processing library ([homepage](https://pythainlp.org))
 
 ### Media
