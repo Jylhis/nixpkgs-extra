@@ -163,6 +163,7 @@ Option references: [NixOS modules](docs/nixos-options.md),
 ### Security
 
 - [`paramspider`](packages/paramspider/package.nix): Mine URL parameters from web archives ([homepage](https://github.com/devanshbatham/ParamSpider))
+- [`spiderfoot`](packages/spiderfoot/package.nix): OSINT automation tool that collects intelligence about a target ([homepage](https://github.com/smicallef/spiderfoot))
 - [`x8`](packages/x8/package.nix): Hidden HTTP parameter discovery suite ([homepage](https://github.com/Sh1Yo/x8))
 <!-- END PACKAGES -->
 
