@@ -1,0 +1,193 @@
+# osv-scanner suppressions for the lockfiles in this directory, read by
+# osv-scanner. Each entry names one advisory and expires on
+# its review date.
+
+[[IgnoredVulns]]
+id = "GHSA-3g3m-2fjr-6pw4"
+ignoreUntil = 2027-01-30
+reason = "glob 10.5.0 in the generated happier lockfile, pulled in by archiver; its dependents pin glob 10"
+
+[[IgnoredVulns]]
+id = "GHSA-ph72-6qx5-m2gq"
+ignoreUntil = 2027-01-30
+reason = "glob 10.5.0 in the generated happier lockfile, pulled in by archiver; its dependents pin glob 10"
+
+[[IgnoredVulns]]
+id = "GHSA-w4g8-mp59-hhc3"
+ignoreUntil = 2027-01-30
+reason = "glob 10.5.0 in the generated happier lockfile, pulled in by archiver; its dependents pin glob 10"
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+ignoreUntil = 2027-01-30
+reason = "minimatch 9.0.9 in the generated happier lockfile, pulled in by glob 10"
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+ignoreUntil = 2027-01-30
+reason = "minimatch 9.0.9 in the generated happier lockfile, pulled in by glob 10"
+
+[[IgnoredVulns]]
+id = "GHSA-25mm-r35j-6hgm"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-2h56-6pjq-xv8m"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-343g-5v7x-x325"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-3wwj-8j6r-q339"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-4pf9-5fpx-xmr6"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-5mp5-f8vr-fwgg"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-5qxq-cgm8-6j7r"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-5vw7-xqq4-x9hg"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-6wwr-g865-f46r"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-72fp-85cc-g945"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-7c32-79xj-j3jp"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-8282-h5g3-523j"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-844h-fxvq-x544"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-9239-v992-p74f"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-98v3-7xjr-fg83"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-9hmx-4f52-v64x"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-9pfw-68pj-348w"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-ffhw-4r4q-5cwv"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-fv35-hr65-fh5c"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-gvrf-jx37-rjv5"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-hjrx-998g-jwmr"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-hqgx-p3r3-2cfg"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-jmj2-9c5q-vw73"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-mhqm-9wj8-w7r4"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-mpg7-vg3p-wc3m"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-p4w4-63wp-74wq"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-p96f-8xj2-g85p"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-q375-c72j-q2hj"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-qm2x-gh7j-rqqf"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-qv2w-fc3h-pm27"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-rgjp-p5j7-w36x"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-wpwg-r92p-fjjh"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"
+
+[[IgnoredVulns]]
+id = "GHSA-xm6h-2993-3ch9"
+ignoreUntil = 2027-01-30
+reason = "tar 7.5.24 in the generated happier lockfile; @happier-dev/cli asks for tar ^7 and every fix is in tar 8, a major version"

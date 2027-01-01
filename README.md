@@ -85,6 +85,7 @@ Option references: [NixOS modules](docs/nixos-options.md),
 ### AI tools
 
 - [`ds4`](packages/ds4/package.nix): Native DeepSeek V4 inference engine with a Strix Halo ROCm backend ([homepage](https://github.com/antirez/ds4))
+- [`happier`](packages/happier/package.nix): Mobile, web and desktop control room for Claude Code, Codex and other coding agents ([homepage](https://happier.dev))
 - [`mem0-server`](packages/mem0-server/package.nix): Self-hosted mem0 REST API server ([homepage](https://github.com/mem0ai/mem0/tree/main/server))
 - [`mem0ai`](packages/mem0ai/package.nix): Long-term memory layer for AI agents ([homepage](https://github.com/mem0ai/mem0))
 - [`openhands`](packages/openhands/package.nix): AI software engineering agent with the Agent Canvas web interface ([homepage](https://github.com/OpenHands/OpenHands))
