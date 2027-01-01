@@ -161,6 +161,7 @@ Option references: [NixOS modules](docs/nixos-options.md),
 
 ### Security
 
+- [`docker-bench-security`](packages/docker-bench-security/package.nix): Checks for common best practices around deploying Docker containers in production ([homepage](https://github.com/docker/docker-bench-security))
 - [`paramspider`](packages/paramspider/package.nix): Mine URL parameters from web archives ([homepage](https://github.com/devanshbatham/ParamSpider))
 - [`x8`](packages/x8/package.nix): Hidden HTTP parameter discovery suite ([homepage](https://github.com/Sh1Yo/x8))
 <!-- END PACKAGES -->
