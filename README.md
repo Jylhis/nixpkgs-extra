@@ -120,6 +120,10 @@ Option references: [NixOS modules](docs/nixos-options.md),
 - [`robotframework-robocop`](packages/robotframework-robocop/package.nix): Linter and formatter for Robot Framework ([homepage](https://github.com/MarketSquare/robotframework-robocop))
 - [`workerd`](packages/workerd/package.nix): Cloudflare Workers JavaScript/Wasm runtime ([homepage](https://github.com/cloudflare/workerd))
 
+### Libraries
+
+- [`pythainlp`](packages/pythainlp/package.nix): Thai natural language processing library ([homepage](https://pythainlp.org))
+
 ### Media
 
 - [`lazylibrarian`](packages/lazylibrarian/package.nix): Follows authors and downloads their ebooks, audiobooks and magazines ([homepage](https://lazylibrarian.gitlab.io/))
