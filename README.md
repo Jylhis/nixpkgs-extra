@@ -162,6 +162,7 @@ Option references: [NixOS modules](docs/nixos-options.md),
 ### Security
 
 - [`docker-bench-security`](packages/docker-bench-security/package.nix): Checks for common best practices around deploying Docker containers in production ([homepage](https://github.com/docker/docker-bench-security))
+- [`dotdotpwn`](packages/dotdotpwn/package.nix): Directory traversal fuzzer for HTTP and FTP servers ([homepage](https://github.com/wireghoul/dotdotpwn))
 - [`paramspider`](packages/paramspider/package.nix): Mine URL parameters from web archives ([homepage](https://github.com/devanshbatham/ParamSpider))
 - [`x8`](packages/x8/package.nix): Hidden HTTP parameter discovery suite ([homepage](https://github.com/Sh1Yo/x8))
 <!-- END PACKAGES -->
